@@ -1,0 +1,1078 @@
+{
+  "market": [
+    {
+      "ticker": "BTC",
+      "logo": "https://assets.coingecko.com/coins/images/1/standard/bitcoin.png?1696501400",
+      "description": "Bitcoin (BTC) is the first cryptocurrency built on blockchain technology, also known as a decentralized digital currency that is based on cryptography. Unlike government-issued or fiat currencies such as US Dollars or Euro which are controlled by central banks, Bitcoin can operate without the need of a central authority like a central bank or a company. The decentralized nature allows it to operate on a peer-to-peer network whereby users are able to send funds to each other without going through intermediaries."
+    },
+    {
+      "ticker": "BNB",
+      "logo": "https://assets.coingecko.com/coins/images/825/standard/bnb-icon2_2x.png?1696501970",
+      "description": "BNB (BNB), previously also known as Binance Coin (BNB), is a cryptocurrency coin created and issued by the cryptocurrency exchange Binance. Initially created on the Ethereum blockchain as an ERC-20 token in July 2017, BNB was migrated over to BNB Smart Chain in February 2019 and became the native coin of the Binance Chain."
+    },
+    {
+      "ticker": "ETC",
+      "logo": "https://assets.coingecko.com/coins/images/453/standard/ethereum-classic-logo.png?1696501717",
+      "description": "Ethereum Classic (ETC) is an open-source, decentralized, blockchain-based distributed cryptocurrency platform that runs smart contracts. Ethereum Classic was established in 2016 after the decentralized autonomous organization (DAO), which used smart contracts operating on the Ethereum blockchain, was hacked."
+    },
+    {
+      "ticker": "BCH",
+      "logo": "https://assets.coingecko.com/coins/images/780/standard/bitcoin-cash-circle.png?1696501932",
+      "description": "Bitcoin Cash (BCH) is a form of cryptocurrency much like Bitcoin. In fact, Bitcoin Cash was a fork of Bitcoin as a result of a chain split when a certain group of Bitcoin developers became dissatisfied with Bitcoin’s overall scalability direction."
+    },
+    {
+      "ticker": "ADA",
+      "logo": "https://assets.coingecko.com/coins/images/975/standard/cardano.png?1696502090",
+      "description": "Cardano is a proof-of-stake blockchain network that supports decentralized applications (dApps) with a multi-asset ledger and smart contracts. Unlike many other blockchains, Cardano does not build on top of technical foundations from Bitcoin or other blockchains. Instead Cardano works with leading academics on research to develop new and innovative solutions, which are subjected to academic peer review and presented at major international conferences. The team then builds a prototype to understand real-world technical and functional implementation issues, enabling the creation of technical specifications before formal development begins. On 22 September 2022, Cardano implemented the Vasil hard fork. The Vasil hard fork is intended to improve smart contract capabilities, increase the chain’s throughput and reduce costs, while also enhancing transaction validation."
+    },
+    {
+      "ticker": "ALGO",
+      "logo": "https://assets.coingecko.com/coins/images/4380/standard/download.png?1696504978",
+      "description": "ALGO is the native cryptocurrency of the Algorand system and is designed to support the decentralized economy and enable equal participation within it."
+    },
+    {
+      "ticker": "APE",
+      "logo": "https://assets.coingecko.com/coins/images/24383/standard/apecoin.jpg?1696523566",
+      "description": "ApeCoin is a digital currency used within the APE Ecosystem, which is governed by the ApeCoin DAO. The token facilitates participation in decentralized governance and transactions in the ecosystem, including the Bored Ape Yacht Club."
+    },
+    {
+      "ticker": "ATOM",
+      "logo": "https://assets.coingecko.com/coins/images/1481/standard/cosmos_hub.png?1696502525",
+      "description": "Cosmos (ATOM) is a cryptocurrency that powers an ecosystem of blockchains designed to scale and interoperate with each other. The team aims to create an Internet of Blockchains, a network of blockchains able to communicate with each other in a decentralized way."
+    },
+    {
+      "ticker": "DASH",
+      "logo": "https://assets.coingecko.com/coins/images/19/standard/dash-logo.png?1696501423",
+      "description": "Dash is an open source cryptocurrency. It is an altcoin that was forked from the Bitcoin protocol. It is also a decentralized autonomous organization (DAO) run by a subset of its users. It was previously known as Xcoin and Darkcoin."
+    },
+    {
+      "ticker": "DOGE",
+      "logo": "https://assets.coingecko.com/coins/images/5/standard/dogecoin.png?1696501409",
+      "description": "Dogecoin is a cryptocurrency created on December 6th, 2013 based on the popular 'Doge' Internet meme and features a Shiba Inu on its logo. The codebase of the project was a fork of Litecoin, so it inherited many of the same features such as the hashing algorithm, with the only difference being branding and large inflationary supply. One of Dogecoin's strengths is its relaxed and fun-loving community. But like most meme coins, this is also a weakness because other currencies are seen as more professional."
+    },
+    {
+      "ticker": "ETH",
+      "logo": "https://assets.coingecko.com/coins/images/279/standard/ethereum.png?1696501628",
+      "description": "Ethereum is a Proof-of-Stake blockchain that powers decentralized applications (dApps) through smart contracts, without being controlled by a centralized entity. As the first blockchain to feature smart contracts, it has the largest ecosystem of decentralized applications, ranging from decentralized exchanges to crypto lending and borrowing platforms and more. Ethereum is also home to numerous Layer 2 solutions that offer users a cheaper and faster way to process transactions on the blockchain. Some of these solutions include Arbitrum, which rolls up multiple transactions into a single transaction on Ethereum, and Polygon’s Proof-of-Stake chain, which is a sidechain that runs parallel to the Ethereum blockchain. "
+    },
+    {
+      "ticker": "LINK",
+      "logo": "https://assets.coingecko.com/coins/images/877/standard/chainlink-new-logo.png?1696502009",
+      "description": "Chainlink is a framework for building Decentralized Oracle Networks (DONs) that bring real-world data onto blockchain networks, enabling the creation of hybrid smart contracts. These DONs provide decentralized services such as Price Feeds, Proof of Reserve, Verifiable Randomness, Keepers, and the ability to connect to any web API. It aims to ensure that the external information (pricing, weather data, event outcomes, etc.) and off-chain computations (randomness, transaction automation, fair ordering, etc.) fed to on-chain smart contracts are reliable and tamper-proof. Chainlink oracle networks are blockchain-agnostic and are incentivized through the native LINK token, used for node payments and network collateral."
+    },
+    {
+      "ticker": "LTC",
+      "logo": "https://assets.coingecko.com/coins/images/2/standard/litecoin.png?1696501400",
+      "description": "Litecoin is a peer-to-peer cryptocurrency created by Charlie Lee. It was created based on the Bitcoin protocol but differs in terms of the hashing algorithm used and its max supply. Litecoin uses the memory intensive Scrypt proof of work mining algorithm. Scrypt allows consumer-grade hardware such as GPU to mine those coins. There will be 84 million Litecoins that can ever be mined, which is 4 times more than Bitcoin's max supply."
+    },
+    {
+      "ticker": "MANA",
+      "logo": "https://assets.coingecko.com/coins/images/878/standard/decentraland-mana.png?1696502010",
+      "description": "MANA is the native token of the system and can be used to buy real estate and virtual assets that are developed and sold by Decentraland users. It is also used in system governance. LAND represents ownership of a metaverse parcel in the Decentraland ecosystem."
+    },
+    {
+      "ticker": "NEO",
+      "logo": "https://assets.coingecko.com/coins/images/480/standard/NEO_512_512.png?1696501735",
+      "description": "The NEO cryptocurrency is used for staking and payments on the network, while it can also be held as an investment and used for voting when staked, or locked. NEO unlocks access to apps hosted on the platform by acting as a form of payment for network participants."
+    },
+    {
+      "ticker": "QTUM",
+      "logo": "https://assets.coingecko.com/coins/images/684/standard/Qtum_Logo_blue_CG.png?1696501874",
+      "description": "QTUM is the native token of the blockchain and is used to pay for executing smart contracts. It can also be staked to help secure the network and used to participate in platform governance. Businesses and developers can deploy QRC-20 tokens – Qtum's own token standard."
+    },
+    {
+      "ticker": "SAND",
+      "logo": "https://assets.coingecko.com/coins/images/12129/standard/sandbox_logo.jpg?1696511971",
+      "description": "Sandbox is a decentralized community owned virtual world. Creators can host custom games and events on the virtual world. Analysts like to compare Sandbox with Roblox due to their similarity in concepts. However the key difference with Sandbox is that players have true ownership of the virtual world assets in the form of NFTs. By doing so, LAND owners can host contests and events, stake SAND to earn and customize assets, monetize assets and experiences, vote in the metaverse governance, play games, and more."
+    },
+    {
+      "ticker": "SOL",
+      "logo": "https://assets.coingecko.com/coins/images/4128/standard/solana.png?1718769756",
+      "description": "Solana is a Layer 1 blockchain that offers users fast speeds and affordable costs. It supports smart contracts and facilitates the creation of decentralized applications (dApps). Projects built on Solana include a variety of DeFi platforms as well as NFT marketplaces, where users can buy Solana-based NFT projects. Its high performance means Solana doesn’t require a traditional scaling Layer 2 solution; instead, Layer 2s on Solana focus on interoperability and connecting Solana to other chains. Solana combines the Proof-of-History (PoH) consensus mechanism alongside the more common Proof-of-Stake. This ensures Solana achieves consensus more quickly while reducing the workload and solving the blockchain trilemma, where developers have to balance decentralization, security, and scalability."
+    },
+    {
+      "ticker": "TRX",
+      "logo": "https://assets.coingecko.com/coins/images/1094/standard/tron-logo.png?1696502193",
+      "description": "Tron is a blockchain-based decentralized operating system much like Ethereum that aims to advance the decentralization of the Internet and its infrastructure. At its core, Tron is a smart contract platform that offers high throughput, high scalability, and high availability for all Decentralized Applications (DApps) in the TRON ecosystem. The Tron blockchain is built around the usability of its native token, Tronix (TRX)."
+    },
+    {
+      "ticker": "UNI",
+      "logo": "https://assets.coingecko.com/coins/images/12504/standard/uniswap-logo.png?1720676669",
+      "description": "UNI is the governance token for Uniswap. UNI was introduced on 16th September 2020 through a retrospective airdrop to users who have interacted with the protocol either by swapping tokens or by providing liquidity. The UNI token allows token holders to participate in the governance of the protocol. Key decisions such as usage of the treasury or future upgrades can be decided through a governance vote."
+    },
+    {
+      "ticker": "XLM",
+      "logo": "https://assets.coingecko.com/coins/images/100/standard/Stellar_symbol_black_RGB.png?1696501482",
+      "description": "Stellar (XLM) is a decentralized peer-to-peer network that is often considered XRP's main competitor. Where XRP is looking at banks, Stellar (XLM) is a form of payment designed from the ground up with the masses in mind."
+    },
+    {
+      "ticker": "XMR",
+      "logo": "https://assets.coingecko.com/coins/images/69/standard/monero_logo.png?1696501460",
+      "description": "Monero (XMR) is the top privacy-centric cryptocurrency based on the CryptoNote protocol, a secure, private and untraceable currency system. Monero uses a special kind of cryptography to ensure that all of its transactions are  remain 100% unlinkable and untraceable. In an increasingly transparent world, you can see why something like Monero can become so desirable."
+    },
+    {
+      "ticker": "XRP",
+      "logo": "https://assets.coingecko.com/coins/images/44/standard/xrp-symbol-white-128.png?1696501442",
+      "description": "Ripple is a privately-held fintech company that provides a global payment solution via its patented payment network called Ripple Network (also known as RippleNet). RippleNet is a payment network that is built on top of Ripple’s consensus ledger, called XRP Ledger (also known as XRPL). Ripple funded the development of the open-source XRP Ledger. Unlike most cryptocurrencies out there that cater to peer-to-peer needs, Ripple was made to connect banks, payment providers and digital asset exchanges, enabling real-time settlement expeditions and lower transaction fees."
+    },
+    {
+      "ticker": "ZEC",
+      "logo": "https://assets.coingecko.com/coins/images/486/standard/circle-zcash-color.png?1696501740",
+      "description": "ZEC is used for transactions and as a reward for miners. Zcash employs two types of tokens: transparent tokens (similar to Bitcoin) and shielded tokens with enhanced privacy through zero-knowledge proofs. The total supply of ZEC tokens is limited to 21 million, similar to Bitcoin."
+    },
+    {
+      "ticker": "XAG",
+      "logo": "https://assets.coingecko.com/coins/images/38668/standard/1_7.png?1718260415",
+      "description": "XAG/USD is how silver is labeled for spot trading on the foreign exchange market. Silver (XAG) is traded against the US dollar (USD), so its price shows how much one ounce of silver is worth in USD."
+    },
+    {
+      "ticker": "XAU",
+      "description": "XAU/USD is the label for spot gold traded on the foreign exchange market. Gold (XAU) is traded against the US dollar (USD), and its price represents the cost of one ounce of gold in USD.",
+      "logo": "https://static.vecteezy.com/system/resources/thumbnails/028/014/437/small/gold-bars-icon-3d-illustratio-png.png"
+    },
+    {
+      "ticker": "XPD",
+      "logo": "https://s3-symbol-logo.tradingview.com/metal/palladium--big.svg",
+      "description": "XPD/USD - Palladium Spot US Dollar."
+    },
+    {
+      "ticker": "XPT",
+      "logo": "https://s3-symbol-logo.tradingview.com/metal/platinum--big.svg",
+      "description": "XPT/USD - Platinum Spot US Dollar."
+    },
+    {
+      "ticker": "XAL",
+      "logo": "https://s3-symbol-logo.tradingview.com/metal/aluminum--big.svg",
+      "description": "XAL/USD - Aluminum Spot US Dollar."
+    },
+    {
+      "ticker": "UKOIL",
+      "logo": "https://s3-symbol-logo.tradingview.com/crude-oil--big.svg",
+      "description": "The underlying instrument for UKOIL is Brent Crude which is traded on the ICE Futures Europe. Brent Crude is a major trading classification of sweet light crude oil that serves as a major benchmark price for purchases of oil worldwide."
+    },
+    {
+      "ticker": "USOIL",
+      "logo": "https://s3-symbol-logo.tradingview.com/crude-oil--big.svg",
+      "description": "US Oil is another name for West Texas Intermediary (WTI) Crude Oil. WTI is the benchmark for Atlantic basin crude oils because of its location in the Gulf coast and central US. The US oil is traded on the New York Mercantile Exchange (NYMEX)."
+    },
+    {
+      "ticker": "XNG",
+      "logo": "https://s3-symbol-logo.tradingview.com/natural-gas--big.svg",
+      "description": "NYSE ARCA NATURAL GAS INDEX"
+    },
+    {
+      "ticker": "AXC",
+      "logo": "https://assets.coingecko.com/coins/images/16879/standard/AXIA_Coin_Decal_Blue-01_%281%29.png?1696516447",
+      "description": "What Is AXIA Coin (AXC)? Axia is a blockchain with a better economic design developed to be more secure, fast, inclusive, and energy-efficient. Axia's ecosystem includes all the Axia-related services and how they interact with each other using blockchain technology."
+    },
+    {
+      "ticker": "DJI",
+      "logo": "https://s3-symbol-logo.tradingview.com/indices/dow-30--big.svg",
+      "description": "Dow Jones Industrial Average Index"
+    },
+    {
+      "ticker": "ES35",
+      "logo": "https://s3-symbol-logo.tradingview.com/indices/ibex-35--big.svg",
+      "description": "ES35 Index Cash"
+    },
+    {
+      "ticker": "EXC",
+      "logo": "https://s3-symbol-logo.tradingview.com/exelon--big.svg",
+      "description": "Exelon Corporation, a utility services holding company, engages in the energy distribution and transmission businesses in the United States and Canada. The company is involved in the purchase and regulated retail sale of electricity and natural gas, transmission and distribution of electricity, and distribution of natural gas to retail customers. It also offers support services, including legal, human resources, information technology, supply management, financial, engineering, customer operations, transmission and distribution planning, asset management, system operations, and power procurement services. It serves distribution utilities, municipalities, and financial institutions, as well as commercial, industrial, governmental, and residential customers. Exelon Corporation was incorporated in 1999 and is headquartered in Chicago, Illinois."
+    },
+    {
+      "ticker": "FRC",
+      "logo": "https://s3-symbol-logo.tradingview.com/first-republic-bank-san-francisco--big.svg",
+      "description": "First Republic Bank engages in the provision of private banking, private business banking, and wealth management. It operates through the Commercial Banking and Wealth Management segments. The Commercial Banking segment gathers deposits, originates and services loans, and invests in investment securities. The Wealth Management segment includes investment management activities of FRIM, money market mutual fund activities and brokerage activities of FRSC, sales of life insurance policies and annuity contracts through FRSC, trust and custody services, and foreign exchange activities. The company was founded by James H. Herbert II in 1985 and is headquartered in San Francisco, CA."
+    },
+    {
+      "ticker": "GEC",
+      "logo": "https://s3-symbol-logo.tradingview.com/global-ed-cmntys--big.svg",
+      "description": "Global Education Communities Corp. is an education service and academic real-estate company, which engages in the provision of educational services, including business management degree programs, career-oriented diploma programs, and language training services. It owns and operates a network of business, technical and language colleges and has cooperative joint programs. The company was founded by Toby Chu on November 17, 1986 and is headquartered in Vancouver, Canada."
+    },
+    {
+      "ticker": "CHC",
+      "logo": "https://s3-symbol-logo.tradingview.com/charter-hall--big.svg",
+      "description": "Charter Hall Group engages in managing and investing in office, retail, and industrial properties. It operates through the following segments: Property Investments, Development investments, and Funds Management. The Property Investments segment comprises an investment portfolio of property funds. The Development investments segment comprises investments in developments. The Funds Management segment offers investment management services and real estate management services. The company was founded by Cedric Fuchs and David John Southon in 1991 and is headquartered in Sydney, Australia."
+    },
+    {
+      "ticker": "HKC",
+      "logo": "https://s3-symbol-logo.tradingview.com/amtd-digital--big.svg",
+      "description": "AMTD Digital, Inc. is a holding company, which engages in the development of digital solutions applications under AMTD SpiderNet platform. It operates through the following segments: Digital Solutions Services-Non Financial Services; Digital Solutions Services-Financial Services; Hotel Operations, Hospitality, and VIP Services; and Digital Media, Content, and Marketing Services, and Others. The Digital Solutions Services-Non Financial Services segment offers paid access to the AMTD SpiderNet ecosystem for investor communications, investor relations, and corporate communications. The Digital Solutions Services-Financial Services segment provides insurance brokerage services. The Hotel Operations, Hospitality, and VIP Services segment is associated with hotel investments and related services. The Digital Media, Content, and Marketing Services, and Others segment promotes digital solutions and digital medium through a library of digital videos and online media platforms. The company was founded on September 12, 2019 and is headquartered in Paris, France."
+    },
+    {
+      "ticker": "JPC",
+      "logo": "https://s3-symbol-logo.tradingview.com/nuveen-dividend-growth--big.svg",
+      "description": "Nuveen Preferred Income Opportunities Fund is a closed-end investment fund. Its investment objective is to achieve high current income and total return. The company was founded in 2003 and is headquartered in Chicago, IL."
+    },
+    {
+      "ticker": "NAC",
+      "logo": "https://s3-symbol-logo.tradingview.com/nuveen-dividend-growth--big.svg",
+      "description": "Nuveen California Quality Municipal Income Fund operates as a closed-end investment fund/investment trust. The fund seeks current income exempt from both regular federal income taxes and California personal income tax by investing its assets majorly in investment-grade quality municipal bonds. The company was founded on December 1, 1998 and is headquartered in Chicago, IL."
+    },
+    {
+      "ticker": "SPC",
+      "logo": "https://s3-symbol-logo.tradingview.com/crossingbridge-pre-merger-spac--big.svg",
+      "description": "SPC actively invests in SPACs that havent completed a shareholder-approved merger or business combination. While focused on US-listed SPACs, the fund could invest in foreign SPACs, including Canada, the Cayman Islands, Bermuda, and the Virgin Islands. SPACs should be trading at or below the SPACs pro rata trust account value to be selected and will be disposed after the merger or business combination. The adviser uses quantitative and qualitative analyses in making investments. The quantitative analysis focuses on the current market price relative to a SPACs underlying pro-rata trust account value and the yield to expected liquidation or redemption date. The qualitative analysis may include factors such as a sponsors background and experience, target industry, and terms of transaction. SPC may also invest in securities offered in a SPAC IPO and may receive additional securities that may include founder shares and warrants that could have restrictions on resale."
+    },
+    {
+      "ticker": "SWI20",
+      "logo": "https://s3-symbol-logo.tradingview.com/indices/swiss-20-index--big.svg",
+      "description": "Switzerland 20 Index"
+    },
+    {
+      "ticker": "UKC",
+      "logo": "https://www.cashconverters.com/wp-content/themes/cash-converters-24/dist/images/cash-converters-logo.svg",
+      "description": "Cash Converters International Limited, together with its subsidiaries, operates as a franchisor and retailer of second-hand goods and financial services stores under the Cash Converters brand name in Australia, New Zealand, the United Kingdom, and internationally. It operates through Personal Finance, Vehicle Financing, Store Operations, New Zealand, and the United Kingdom (UK) segments. The Personal Finance segment offers personal loans. Its Vehicle Financing segment provides motor vehicle financing services. The Store Operations segment is involved in the retail sale of new and second-hand goods, as well as in cash advance and pawnbroking operations through corporate owned stores in Australia. Its New Zealand segment engages in the retail sale of new and second-hand goods, and personal loan and pawnbroking operations through corporate owned stores in New Zealand, as well as in the collection of franchise income from the New Zealand franchisee network. The UK segment is involved in the retail sale of new and second-hand goods at corporate owned stores in the United Kingdom, as well as in the collection of franchise income from the United Kingdom franchisee network. Cash Converters International Limited was founded in 1984 and is headquartered in Perth, Australia."
+    },
+    {
+      "ticker": "RUSS2000",
+      "logo": "https://s3-symbol-logo.tradingview.com/indices/russell-2000--big.svg",
+      "description": "The Russell 2000 Index is a subset of the Russell 3000® Index which is designed to represent approximately 98% of the investable US equity market. It includes approximately 2,000 of the smallest securities based on a combination of their market cap and current index membership."
+    },
+    {
+      "ticker": "AAL",
+      "logo": "https://s3-symbol-logo.tradingview.com/american-airlines-group--big.svg",
+      "description": "American Airlines Group, Inc. is a holding company, which engages in the operation of a network carrier through its principal wholly-owned mainline operating subsidiary, American. The firm offers air transportation for passengers and cargo. It operates through the following geographical segments: Department of Transportation Domestic, Department of Transportation Latin America, Department of Transportation Atlantic, and Department of Transportation Pacific. The company was founded on December 9, 2013 and is headquartered in Fort Worth, TX."
+    },
+    {
+      "ticker": "ABBV",
+      "logo": "https://s3-symbol-logo.tradingview.com/abbvie--big.svg",
+      "description": "AbbVie, Inc. is a research-based biopharmaceutical company, which engages in the development and sale of pharmaceutical products. It focuses on treating conditions such as chronic autoimmune diseases in rheumatology, gastroenterology, and dermatology, oncology, including blood cancers, virology, hepatitis C virus (HCV) and human immunodeficiency virus (HIV), neurological disorders, such as Parkinson's, metabolic, comprising thyroid disease and complications associated with cystic fibrosis, pain associated with endometriosis, and other serious health conditions. The company was founded on October 19, 2011 and is headquartered in North Chicago, IL."
+    },
+    {
+      "ticker": "ACB",
+      "logo": "https://s3-symbol-logo.tradingview.com/aurora-cannabis--big.svg",
+      "description": "Aurora Cannabis, Inc. engages in the production, distribution, and sale of cannabis and cannabis-derivative products. It operates through the Cannabis and Plant Propagation segments. The company was founded by Terry Booth and Steve Dobler on December 21, 2006 and is headquartered in Edmonton, Canada."
+    },
+    {
+      "ticker": "AMZN",
+      "logo": "https://s3-symbol-logo.tradingview.com/amazon--big.svg",
+      "description": "Amazon.com, Inc. engages in the provision of online retail shopping services. It operates through the following business segments: North America, International, and Amazon Web Services (AWS). The North America segment includes retail sales of consumer products and subscriptions through North America-focused websites such as amazon.com and amazon.ca. The International segment offers retail sales of consumer products and subscriptions through internationally-focused websites. The Amazon Web Services segment involves in the global sales of compute, storage, database, and AWS service offerings for start-ups, enterprises, government agencies, and academic institutions. The company was founded by Jeffrey P. Bezos in July 1994 and is headquartered in Seattle, WA."
+    },
+    {
+      "ticker": "AXP",
+      "logo": "https://s3-symbol-logo.tradingview.com/american-express--big.svg",
+      "description": "American Express Co. is an integrated payments company, which engages in the provision of credit and charge cards to consumers, small businesses, mid-sized companies, and large corporations. It operates through the following segments: the United States Consumer Services (USCS), Commercial Services (CS), International Card Services (ICS), Global Merchant and Network Services (GMNS), and Corporate and Other. The USCS segment includes proprietary consumer cards and provides services to consumers including travel and lifestyle services as well as banking and non-card financing products. The CS segment offers proprietary corporate and small business cards and provides services to businesses including payment and expense management, banking, and non-card financing products. The ICS segment focuses on providing services to international customers including travel and lifestyle services and managing certain international joint ventures and loyalty coalition businesses. The GMNS segment is involved in operating a global payments network that processes and settles card transactions, acquires merchants, and provides multi-channel marketing programs and capabilities, services and data analytics. The Corporate and Other segment covers corporate functions and certain other businesses and operations. The company was founded by Henry Wells, William G. Fargo, and John Warren Butterfield on March 28, 1850 and is headquartered in New York, NY."
+    },
+    {
+      "ticker": "AZN",
+      "logo": "https://s3-symbol-logo.tradingview.com/astrazeneca--big.svg",
+      "description": "AstraZeneca Plc is a holding company, which engages in the research, development, manufacture, and commercialization of prescription medicines. The company was founded on June 17, 1992 and is headquartered in Cambridge, the United Kingdom."
+    },
+    {
+      "ticker": "BABA",
+      "logo": "https://s3-symbol-logo.tradingview.com/alibaba--big.svg",
+      "description": "Alibaba Group Holding Ltd engages in providing online and mobile marketplaces in retail and wholesale trade. It operates through the following business segments: Core Commerce; Cloud Computing; Digital Media & Entertainment; and Innovation Initiatives and Others. The Core Commerce segment comprises of platforms operating in retail and wholesale. The Cloud Computing segment consists of Alibaba Cloud, which offers elastic computing, database, storage and content delivery network, large scale computing, security, management and application, big data analytics, a machine learning platform, and other services provide for enterprises of different sizes across various industries. The Digital Media & Entertainment segment relates to the Youko Tudou and UC Browser business. The Innovation Initiatives and Others segment includes businesses such as AutoNavi, DingTalk, Tmall Genie, and others. The company was founded by Chung Tsai and Yun Ma on June 28, 1999 and is headquartered in Hangzhou, China."
+    },
+    {
+      "ticker": "BAC",
+      "logo": "https://s3-symbol-logo.tradingview.com/bank-of-america--big.svg",
+      "description": "Bank of America Corporation is a bank and financial holding company, which engages in the provision of banking and nonbank financial services. It operates through the following segments: Consumer Banking, Global Wealth and Investment Management, Global Banking, Global Markets, and All Other. The Consumer Banking segment offers credit, banking, and investment products and services to consumers and small businesses. The Global Wealth and Investment Management provides client experience through a network of financial advisors focused on to meet their needs through a full set of investment management, brokerage, banking, and retirement products. The Global Banking segment deals with lending-related products and services, integrated working capital management and treasury solutions to clients, and underwriting and advisory services. The Global Markets segment includes sales and trading services, as well as research, to institutional clients across fixed-income, credit, currency, commodity, and equity businesses. The All Other segment consists of asset and liability management activities, equity investments, non-core mortgage loans and servicing activities, the net impact of periodic revisions to the mortgage servicing rights (MSR) valuation model for both core and non-core MSRs, other liquidating businesses, residual expense allocations and other. The company was founded by Amadeo Peter Giannini in 1904 is headquartered in Charlotte, NC."
+    },
+    {
+      "ticker": "BP",
+      "logo": "https://s3-symbol-logo.tradingview.com/bp--big.svg",
+      "description": "BP Plc operates as an integrated oil and gas company. It operates through the following segments: Upstream, Downstream and Rosneft. The Upstream segment engages in the oil and natural gas exploration, field development and production, midstream transportation, storage and processing, and marketing and trade of natural gas, including liquefied natural gas and power, and natural gas liquids. The Downstream segment refines, manufactures, markets, transports, supplies, and trades crude oil, petroleum, petrochemicals products and related services to wholesale and retail customers. The Rosneft segment engages in investment activities. The company was founded by William Knox D'Arcy on April 14, 1909 and is headquartered in London, the United Kingdom."
+    },
+    {
+      "ticker": "C",
+      "logo": "https://s3-symbol-logo.tradingview.com/citigroup--big.svg",
+      "description": "Citigroup Inc. (Citi) is a financial services holding company. The Company's whose businesses provide consumers, corporations, governments and institutions with a range of financial products and services, including consumer banking and credit, corporate and investment banking, securities brokerage, trade and securities services and wealth management. The Company operates through two segments: Citicorp and Citi Holdings. Citicorp is the Company's global bank for consumers and businesses and represents its core franchises. Citicorp is focused on providing products and services to customers and leveraging the Company's global network, including various economies. As of December 31, 2016, Citicorp was present in 97 countries and jurisdictions, and offered services in over 160 countries and jurisdictions. Global Consumer Banking (GCB) provides traditional banking services to retail customers through retail banking, including Citi-branded cards and Citi retail services."
+    },
+    {
+      "ticker": "CAT",
+      "logo": "https://s3-symbol-logo.tradingview.com/caterpillar--big.svg",
+      "description": "Caterpillar, Inc. engages in the business of manufacturing construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives. It operates through the following segments: Construction Industries, Resource Industries, Energy and Transportation, Financial Products, and All Other. The Construction Industries segment is involved in supporting customers using machinery in infrastructure and building construction applications. The Resource Industries segment offers machinery in mining, heavy construction, quarry, and aggregates. The Energy and Transportation segment focuses on reciprocating engines, turbines, diesel-electric locomotives, and related services across industries serving oil and gas, power generation, industrial, and transportation applications including marine- and rail-related businesses. The Financial Products segment provides financing alternatives to customers and dealers for Caterpillar products and services, as well as financing for power generation facilities. The All Other segment includes activities such as the business strategy, product management, and development, and manufacturing filters and fluids, undercarriage, tires and rims, engaging tools, and fluid transfers. The company was founded on April 15, 1925 and is headquartered in Irving, TX."
+    },
+    {
+      "ticker": "ZM",
+      "logo": "https://s3-symbol-logo.tradingview.com/zoom-video-communications--big.svg",
+      "description": "Zoom Video Communications, Inc. engages in the provision of video-first communications platform. The firm offers meetings, chat, rooms and workspaces, phone systems, video webinars, marketplace, and developer platform products. It serves the education, finance, government, and healthcare industries. Its platform helps people to connect through voice, chat, content sharing, and face-to-face video experiences. The company was founded by Eric S. Yuan in 2011 and is headquartered in San Jose, CA."
+    },
+    {
+      "ticker": "DIS",
+      "logo": "https://s3-symbol-logo.tradingview.com/walt-disney--big.svg",
+      "description": "The Walt Disney Co is a diversified international family entertainment and media enterprise. It operates through the following segments: Disney Media and Entertainment Distribution (DMED) and Disney Parks, Experiences and Products (DPEP). The DMED segment encompasses the company's global film and episodic television content production and distribution activities. The DPEP segment includes significant lines of business like parks and experiences and consumer products. The company was founded by Walter Elias Disney on October 16, 1923 and is headquartered in Burbank, CA."
+    },
+    {
+      "ticker": "EBAY",
+      "logo": "https://s3-symbol-logo.tradingview.com/ebay--big.svg",
+      "description": "eBay, Inc. operates as a commerce company. The company platforms include online marketplace and its localized counterparts, including off-platform businesses in South Korea, Japan, and Turkey, as well as eBay’s suite of mobile apps. The company technologies and services are designed to give buyers choice and a breadth of relevant inventory and to enable sellers worldwide to organize and offer their inventory for sale, virtually anytime and anywhere. The company was founded by Pierre M. Omidyar in September 1995 and is headquartered in San Jose, CA."
+    },
+    {
+      "ticker": "GE",
+      "logo": "https://s3-symbol-logo.tradingview.com/general-electric--big.svg",
+      "description": "GE Aerospace is an American aircraft company, which provides jet and turboprop engines, as well as integrated systems for commercial, military, business, and general aviation aircraft. Its portfolio of brands includes Avio Aero, Unison, GE Additive and Dowty Propellers. The company was founded by Thomas Alva Edison in 1878 and is headquartered in Cincinnati, OH."
+    },
+    {
+      "ticker": "GOOGL",
+      "logo": "https://s3-symbol-logo.tradingview.com/alphabet--big.svg",
+      "description": "Alphabet, Inc is a holding company, which engages in the business of acquisition and operation of different companies. It operates through the Google and Other Bets segments. The Google segment includes its main Internet products such as ads, Android, Chrome, hardware, Google Cloud, Google Maps, Google Play, Search, and YouTube. The Other Bets segment consists of businesses such as Access, Calico, CapitalG, GV, Verily, Waymo, and X. The company was founded by Lawrence E. Page and Sergey Mikhaylovich Brin on October 2, 2015 and is headquartered in Mountain View, CA."
+    },{
+      "ticker": "GS",
+      "logo": "https://s3-symbol-logo.tradingview.com/golden-sachs-etf-trust-goldman--big.svg",
+      "description": "The Goldman Sachs Group, Inc. engages in the provision of financial services. It operates through the following business segments: Global Banking and Markets, Asset and Wealth Management, and Platform Solutions. The Global Banking and Markets segment includes investment banking, global investments, and equity and debt investments. The Asset and Wealth Management segment relates to the direct-to-consumer banking business which includes lending, deposit-taking, and investing. The Platform Solutions segment includes consumer platforms such as partnerships offering credit cards and point-of-sale financing, and transaction banking. The company was founded by Marcus Goldman in 1869 and is headquartered in New York, NY."
+    },{
+      "ticker": "IBM",
+      "logo": "https://s3-symbol-logo.tradingview.com/international-bus-mach--big.svg",
+      "description": "International Business Machines Corporation (IBM) is a technology company. The Company operates through five segments: Cognitive Solutions, Global Business Services (GBS), Technology Services & Cloud Platforms, Systems and Global Financing. The Cognitive Solutions segment delivers a spectrum of capabilities, from descriptive, predictive and prescriptive analytics to cognitive systems. Cognitive Solutions includes Watson, a cognitive computing platform that has the ability to interact in natural language, process big data, and learn from interactions with people and computers. The GBS segment provides clients with consulting, application management services and global process services. The Technology Services & Cloud Platforms segment provides information technology infrastructure services. The Systems segment provides clients with infrastructure technologies. The Global Financing segment includes client financing, commercial financing, and remanufacturing and remarketing."
+    },{
+      "ticker": "JPM",
+      "logo": "https://s3-symbol-logo.tradingview.com/jpmorgan-chase--big.svg",
+      "description": "JPMorgan Chase & Co is a financial holding company. It provides financial and investment banking services. The firm offers a range of investment banking products and services in all capital markets, including advising on corporate strategy and structure, capital raising in equity and debt markets, risk management, market making in cash securities and derivative instruments, and brokerage and research. It operates through the following segments: Consumer and Community Banking, Corporate and Investment Bank, Commercial Banking, and Asset and Wealth Management. The Consumer and Community Banking segment serves consumers and businesses through personal service at bank branches and through automated teller machine, online, mobile, and telephone banking. The Corporate and Investment Bank segment offers a suite of investment banking, market-making, prime brokerage, and treasury and securities products and services to a global client base of corporations, investors, financial institutions, government and municipal entities. The Commercial Banking segment delivers services to U.S. and its multinational clients, including corporations, municipalities, financial institutions, and non profit entities. It also provides financing to real estate investors and owners as well as financial solutions, including lending, treasury services, investment banking, and asset management. The Asset and Wealth Management segment provides asset and wealth management services. The company was founded in 1968 and is headquartered in New York, NY."
+    },{
+      "ticker": "KOF",
+      "logo": "https://s3-symbol-logo.tradingview.com/coca-cola--big.svg",
+      "description": "Kaufman & Broad SA builds and develops residential properties. Its products include single-family homes in communities, apartments, commercial property, showroom, and others. The company was founded on June 28, 1968 and is headquartered in Neuilly-sur-Seine, France."
+    },{
+      "ticker": "MA",
+      "logo": "https://s3-symbol-logo.tradingview.com/mastercard--big.svg",
+      "description": "Mastercard, Inc operates as a technology company. The firm engages in the payments industry that connects consumers, financial institutions, merchants, governments and business. It offers payment solutions for the development and implementation of credit, debit, prepaid, commercial and payment programs. The company was founded in 1966 and is headquartered in Purchase, NY."
+    },{
+      "ticker": "MCD",
+      "logo": "https://s3-symbol-logo.tradingview.com/mcdonalds--big.svg",
+      "description": "McDonald's Corp engages in the operation and franchising of restaurants. It operates through the following segments: U.S.; International Operated Markets, and International Developmental Licensed Markets and Corporate. The U.S. segment focuses its operations in the United States. The International Operated Markets segment comprises operations and franchising of restaurant in Australia, Canada, France, Germany, Italy, the Netherlands, Russia, Spain, and the U.K. The International Developmental Licensed Markets and Corporate segment consists developmental licensee and affiliate markets in the McDonald’s system. The firm's products include Big Mac, Quarter Pounder with Cheese, Filet-O-Fish, several chicken sandwiches, Chicken McNuggets, wraps, McDonald's Fries, salads, oatmeal, shakes, McFlurry desserts, sundaes, soft serve cones, pies, soft drinks, coffee, McCafe beverages, and other beverages. The company was founded by Raymond Albert Kroc on April 15, 1955 and is headquartered in Oak Brook, IL."
+    },{
+      "ticker": "MET",
+      "logo": "https://s3-symbol-logo.tradingview.com/metlife--big.svg",
+      "description": "MetLife, Inc. engages in providing insurance and financial services to individual and institutional customers. It operates through the following segments: Group Benefits, Retirement and Income Solutions (RIS), Asia, MetLife Holdings, and Corporate and Other. The Group Benefits segment offers group life insurance products with renewable term policies. The RIS segment contains short and long-duration products, including capital market products, pension risk transfers, structured settlements, and other benefit funding products. The Asia segment focuses on Japan only and offers traditional life insurance, and accident and health products. The MetLife Holdings segment includes traditional and universal life products. The Corporate and Other segment refers to surplus investment portfolios used to fund capital and liquidity needs. The company was founded on March 24, 1868 and is headquartered in New York, NY."
+    },{
+      "ticker": "META",
+      "logo": "https://s3-symbol-logo.tradingview.com/meta-platforms--big.svg",
+      "description": "Meta Platforms, Inc., engages in the development of social media applications. It builds technology that helps people connect, find communities, and grow businesses. It operates through the Family of Apps (FoA) and Reality Labs (RL) segments. The FoA segment consists of Facebook, Instagram, Messenger, WhatsApp, and other services. The RL segment includes augmented and virtual reality related consumer hardware, software, and content. The company was founded by Mark Elliot Zuckerberg, Dustin Moskovitz, Chris R. Hughes, Andrew McCollum, and Eduardo P. Saverin on February 4, 2004, and is headquartered in Menlo Park, CA."
+    },{
+      "ticker": "MRNA",
+      "logo": "https://s3-symbol-logo.tradingview.com/moderna--big.svg",
+      "description": "Moderna, Inc. engages in the development of transformative medicines based on messenger ribonucleic acid (mRNA). Its product pipeline includes the following modalities: prophylactic vaccines, cancer vaccines, intratumoral immuno-oncology, localized regenerative therapeutics, systemic secreted therapeutics, and systemic intracellular therapeutics. The company was founded by Noubar B. Afeyan, Robert S. Langer, Jr., Derrick J. Rose and Kenneth R. Chien in 2010 and is headquartered in Cambridge, MA."
+    },{
+      "ticker": "MS",
+      "logo": "https://s3-symbol-logo.tradingview.com/morgan-stanley--big.svg",
+      "description": "Morgan Stanley operates as a global financial services company. The firm provides investment banking products and services to its clients and customers including corporations, governments, financial institutions, and individuals. It operates through the following segments: Institutional Securities, Wealth Management, and Investment Management. The Institutional Services segment provides financial advisory, capital-raising services, and related financing services on behalf of institutional investors. The Wealth Management segment offers brokerage and investment advisory services covering various types of investments, including equities, options, futures, foreign currencies, precious metals, fixed-income securities, mutual funds, structured products, alternative investments, unit investment trusts, managed futures, separately managed accounts, and mutual fund asset allocation programs. The Investment Management segment provides equity, fixed income, alternative investments, real estate, and merchant banking strategies. The company was founded by Harold Stanley and Henry S. Morgan in 1924 and is headquartered in New York, NY."
+    },{
+      "ticker": "MSFT",
+      "logo": "https://s3-symbol-logo.tradingview.com/microsoft--big.svg",
+      "description": "Microsoft Corp engages in the development and support of software, services, devices, and solutions. It operates through the following business segments: Productivity and Business Processes; Intelligent Cloud; and More Personal Computing. The Productivity and Business Processes segment comprises products and services in the portfolio of productivity, communication, and information services of the company spanning a variety of devices and platform. The Intelligent Cloud segment refers to the public, private, and hybrid serve products and cloud services of the company which can power modern business. The More Personal Computing segment encompasses products and services geared towards the interests of end users, developers, and IT professionals across all devices. The firm also offers operating systems; cross-device productivity applications; server applications; business solution applications; desktop and server management tools; software development tools; video games; personal computers, tablets; gaming and entertainment consoles; other intelligent devices; and related accessories. The company was founded by Paul Gardner Allen and William Henry Gates III in 1975 and is headquartered in Redmond, WA."
+    },{
+      "ticker": "MSI",
+      "logo": "https://s3-symbol-logo.tradingview.com/motorola-solutions--big.svg",
+      "description": "Motorola Solutions, Inc. engages in the provision of communication infrastructure, devices, accessories, software, and services. It operates through the following segments: Products and Systems Integration, and Software and Services. The Products and Systems Integration segment includes a portfolio of infrastructure, devices, accessories, and video security devices, and the implementation and integration of such systems, devices, and applications. The Software and Services segment includes the provision of public safety and enterprise Command Center Software, unified communications applications, and video software solutions. The company was founded on September 25, 1928 and is headquartered in Chicago, IL."
+    },{
+      "ticker": "NFLX",
+      "logo": "https://s3-symbol-logo.tradingview.com/netflix--big.svg",
+      "description": "Netflix, Inc operates as a streaming entertainment service company. The firm provides subscription service streaming movies and television episodes over the Internet and sending DVDs by mail. It operates through the following segments: Domestic Streaming, International Streaming and Domestic DVD. The Domestic Streaming segment derives revenues from monthly membership fees for services consisting of streaming content to its members in the United States. The International Streaming segment includes fees from members outside the United States. The Domestic DVD segment covers revenues from services consisting of DVD-by-mail. The company was founded by Marc Randolph and Wilmot Reed Hastings Jr. on August 29, 1997 and is headquartered in Los Gatos, CA."
+    },{
+      "ticker": "NVDA",
+      "logo": "https://s3-symbol-logo.tradingview.com/nvidia--big.svg",
+      "description": "NVIDIA Corp engages in the design and manufacture of computer graphics processors, chipsets, and related multimedia software. It operates through the following segments: Graphics Processing Unit (GPU), Tegra Processor, and All Other. The GPU segment comprises of product brands, which aims specialized markets including GeForce for gamers; Quadro for designers; Tesla and DGX for AI data scientists and big data researchers; and GRID for cloud-based visual computing users. The Tegra Processor segment integrates an entire computer onto a single chip, and incorporates GPUs and multi-core CPUs to drive supercomputing for autonomous robots, drones, and cars, as well as for consoles and mobile gaming and entertainment devices. The All Other segment refers to the stock-based compensation expense, corporate infrastructure and support costs, acquisition-related costs, legal settlement costs, and other non-recurring charges. The company was founded by Jen Hsun Huang, Chris A. Malachowsky, and Curtis R. Priem in January 1993 and is headquartered in Santa Clara, CA."
+    },{
+      "ticker": "PEP",
+      "logo": "https://s3-symbol-logo.tradingview.com/pepsico--big.svg",
+      "description": "PepsiCo, Inc. is a global food and beverage company. The Company's portfolio of brands includes Frito-Lay, Gatorade, Pepsi-Cola, Quaker and Tropicana. The Company operates through six segments: Frito-Lay North America (FLNA), Quaker Foods North America (QFNA), North America Beverages (NAB), Latin America, Europe Sub-Saharan Africa (ESSA), and Asia, Middle East and North Africa (AMENA). The FLNA segment includes its branded food and snack businesses in the United States and Canada. The QFNA segment includes its cereal, rice, pasta and other branded food businesses in the United States and Canada. The NAB segment includes its beverage businesses in the United States and Canada. The Latin America segment includes its beverage, food and snack businesses in Latin America. The ESSA segment includes its beverage, food and snack businesses in Europe and Sub-Saharan Africa. The AMENA segment includes its beverage, food and snack businesses in Asia, Middle East and North Africa."
+    },{
+      "ticker": "PFE",
+      "logo": "https://s3-symbol-logo.tradingview.com/pfizer--big.svg",
+      "description": "Pfizer Inc is a research-based global biopharmaceutical company. It engages in the discovery, development, manufacture, marketing, sales and distribution of biopharmaceutical products worldwide. The firm works across developed and emerging markets to advance wellness, prevention, treatments and cures that challenge the most feared diseases. The company was founded by Charles Pfizer Sr. and Charles Erhart in 1849 and is headquartered in New York, NY."
+    },{
+      "ticker": "PYPL",
+      "logo": "https://s3-symbol-logo.tradingview.com/paypal--big.svg",
+      "description": "PayPal Holdings, Inc. engages in the development of technology platforms that enable digital payments and simplifies commerce experiences on behalf of merchants and consumers worldwide. Its solutions include PayPal, PayPal Credit, Braintree, Venmo, Xoom, and Paydiant products. The firm also enables consumers to exchange funds with merchants using funding sources, which include bank account, PayPal account balance, PayPal Credit account, credit, and debit card or other stored value products. It operates through United States and Other Countries geographical segments. The company was founded in December 1998 and is headquartered in San Jose, CA."
+    },{
+      "ticker": "RACE",
+      "logo": "https://s3-symbol-logo.tradingview.com/ferrari--big.svg",
+      "description": "Ferrari NV is a holding company, which engages in the design, engineering, production, and sale of luxury sports cars. The firm's models include the F12Berlinetta, 488GTB, 488 Spider, 458 Speciale, California T, the LaFerrari Hybrid, LaFerrari, and the FF four-wheel drive. It participates in car racing such as Formula One. The company was founded by Enzo Anselmo Ferrari in 1939 and is headquartered in Maranello, Italy."
+    },{
+      "ticker": "SONY",
+      "logo": "https://s3-symbol-logo.tradingview.com/sony--big.svg",
+      "description": "Sony Group Corp. engages in the development, design, manufacture, and sale of electronic equipment, instruments, devices, game consoles, and software for consumers, professionals and industrial markets. It operates through the following segments: Game and Network Services, Music, Pictures, Home Entertainment and Sound, Imaging Products and Solutions, Mobile Communications, Semiconductors, Financial Services, and Others. The Game and Network Services segment deals with gaming machines, software and network services. The Music segment produces and publishes music and provides image media platforms. The Pictures segment handles film production, television program creation, and media networks. The Home Entertainment and Sound segment offers LCD televisions, home audio, Blu-ray Disc players and recorders, and memory-based portable audio devices. The Imaging Products and Solutions segment provides digital imaging products, professional solutions, and medical goods. The Mobile Communications segment deals with mobile phones and Internet services business. The Semiconductors segment provides image sensors and camera modules. The Financial Services segment manages the life insurance and non-life insurance operations and banking business. The Others segment includes personal computer (PC) business, overseas Blu-ray Disc, DVD and CD manufacturing, and battery business. The company was founded by Akio Morita and Masaru Ibuka on May 7, 1946 and is headquartered in Tokyo, Japan."
+    },{
+      "ticker": "SPOT",
+      "logo": "https://s3-symbol-logo.tradingview.com/spotify-technology--big.svg",
+      "description": "Spotify Technology SA is a digital music service offering music fans instant access to a world of music. The company operates through the following segments: Premium and Ad-Supported. The Premium segment provides subscribers with unlimited online and offline high-quality streaming access of music and podcasts on computers, tablets, and mobile devices, users can connect through speakers, receivers, televisions, cars, game consoles, and smart watches. It also offers a music listening experience without commercial breaks. The Ad-Supported segment provides users with limited on-demand online access of music and unlimited online access of podcasts on their computers, tablets, and compatible mobile devices. It also serves both premium subscriber acquisition channel and a robust option for users who are unable or unwilling to pay a monthly subscription fee but still want to enjoy access to a wide variety of high-quality audio content. The company was founded by Daniel Ek and Martin Lorentzon in April, 2006 and is headquartered in Luxembourg."
+    },{
+      "ticker": "T",
+      "logo": "https://s3-symbol-logo.tradingview.com/at-and-t--big.svg",
+      "description": "AT&T Inc. is a holding company that provides communications and digital entertainment services in the United States and the world. The Company operates through four segments: Business Solutions, Entertainment Group, Consumer Mobility and International. The Company offers its services and products to consumers in the United States, Mexico and Latin America and to businesses and other providers of telecommunications services worldwide. It also owns and operates three regional TV sports networks, and retains non-controlling interests in another regional sports network and a network dedicated to game-related programming, as well as Internet interactive game playing. Its services and products include wireless communications, data/broadband and Internet services, digital video services, local and long-distance telephone services, telecommunications equipment, managed networking, and wholesale services. Its subsidiaries include AT&T Mobility and SKY Brasil Servicos Ltda."
+    },{
+      "ticker": "TLRY",
+      "logo": "https://s3-symbol-logo.tradingview.com/tilray--big.svg",
+      "description": "Tilray Brands, Inc. is a global cannabis-lifestyle and consumer packaged goods company, which focuses on medical cannabis research and the cultivation, processing, and distribution of cannabis products worldwide. It operates through the followings segments: Cannabis Business, Distribution Business, Beverage Alcohol Business, and Wellness Business. The Cannabis Business segment focuses on cultivation, production, distribution, and sale of both medical and adult-use cannabis products. The Distribution Business segment is involved in purchase, resale, and distribution of pharmaceutical and wellness products. The Beverage Alcohol Business segment refers to the production, marketing, and sale of beverages. The Wellness Business segment represents the production, marketing, and distribution of hemp-based food and other wellness products. The company was founded on January 24, 2018 and is headquartered in Leamington, Canada."
+    },{
+      "ticker": "TSLA",
+      "logo": "https://s3-symbol-logo.tradingview.com/tesla--big.svg",
+      "description": "Tesla, Inc. engages in the design, development, manufacture, and sale of electric vehicles and energy generation and storage systems. The company operates through Automotive and Energy Generation and Storage. The Automotive segment includes the design, development, manufacture, sale, and lease of electric vehicles as well as sales of automotive regulatory credits. The Energy Generation and Storage segment is involved in the design, manufacture, installation, sale, and lease of stationary energy storage products and solar energy systems, and sale of solar energy systems incentives. The company was founded by Jeffrey B. Straubel, Elon Reeve Musk, Martin Eberhard, and Marc Tarpenning on July 1, 2003 and is headquartered in Austin, TX."
+    },{
+      "ticker": "TTE",
+      "logo": "https://s3-symbol-logo.tradingview.com/total--big.svg",
+      "description": "TotalEnergies SE is a global integrated energy company, which engages in the production of oil and biofuels, natural gas and green gases, renewables and electricity. It operates through the following business segments: Exploration & Production, Integrated LNG, Integrated Power, Refining & Chemicals, and Marketing & Services. The Exploration & Production segment encompasses oil and natural gas exploration and production activities. The Integrated LNG segment includes the integrated gas chain (including upstream and midstream LNG activities) as well as biogas, hydrogen and gas trading activities. The Integrated Power segment involves in the generation, storage, electricity trading and B2B-B2C distribution of gas and electricity. The Refining & Chemicals segment engages in the activities of refining, petrochemicals and specialty chemicals. This segment also includes the activities of oil supply, trading and marine shipping. The Marketing & Services segment includes the global activities of supply and marketing in the field of petroleum products. The company was founded on March 28, 1924 and is headquartered in Courbevoie, France."
+    },{
+      "ticker": "UBER",
+      "logo": "https://s3-symbol-logo.tradingview.com/uber--big.svg",
+      "description": "Uber Technologies, Inc provides a platform that allows users to access transportation and food ordering services. The Company operates through two segments: Core Platform and Other Bets. The Core Platform segment consists of Ridesharing and Uber Eats. The Other bets segment consists of Uber Freight and New Mobility platforms. Ridesharing refers to products that connects consumers with drivers who provide rides in a variety of vehicles, such as cars, auto rickshaws, motorbikes, minibuses and taxis. Its Uber Eats platform allows consumers to search for and discover local restaurants and order meals through online. Its Freight platform creates a transparent and on-demand marketplace that connects shippers and carriers. New Mobility product that provide consumers with access to rides through a variety of modes, including dockless e-bikes and e-scooters."
+    },{
+      "ticker": "UBS",
+      "logo": "https://s3-symbol-logo.tradingview.com/ubs-group--big.svg",
+      "description": "UBS Group AG is a holding company, which engages in the provision of financial management solutions. It operates through the following segments: Global Wealth Management, Personal and Corporate Banking, Asset Management, Investment Bank, Non-Core and Legacy, and Group Items. The Global Wealth Management segment involves the provision of advice and solutions and offers investment management, estate planning and corporate finance, banking products and services. The Personal and Corporate segment focuses on offering retirement, financing, investments and strategic transactions through its branch network and digital channels. The Asset Management segment consists of capabilities and styles, and advisory support. The Investment Bank segment includes research, advisory services, facilitating clients raising debt and equity from the public, private, and capital markets, cash and derivatives trading. The Non-Core and Legacy segment refers to assets and liabilities prior to the acquisition. The Group Items segment consists of Technology, Corporate Services, Human Resources, Finance, Legal, Risk Control, Compliance, Regulatory and Governance, Communications and Branding, Group Sustainability and Impact, Chief Strategy Office, and Group Treasury. The company was founded on June 29, 1998 and is headquartered in Zurich, Switzerland."
+    },{
+      "ticker": "WFC",
+      "logo": "https://s3-symbol-logo.tradingview.com/wells-fargo--big.svg",
+      "description": "Wells Fargo & Company is a bank holding company. The Company is a diversified financial services company. It has three operating segments: Community Banking, Wholesale Banking, and Wealth and Investment Management. The Company offers its services under three categories: personal, small business and commercial. It provides retail, commercial and corporate banking services through banking locations and offices, the Internet and other distribution channels to individuals, businesses and institutions in all 50 states, the District of Columbia and in other countries. It provides other financial services through its subsidiaries engaged in various businesses, including wholesale banking, mortgage banking, consumer finance, equipment leasing, agricultural finance, commercial finance, securities brokerage and investment banking, computer and data processing services, investment advisory services, mortgage-backed securities servicing and venture capital investment."
+    },{
+      "ticker": "V",
+      "logo": "https://s3-symbol-logo.tradingview.com/visa--big.svg",
+      "description": "Visa, Inc engages in the provision of digital payment services. It also facilitates global commerce through the transfer of value and information among global network of consumers, merchants, financial institutions, businesses, strategic partners, and government entities. It offers debit card, credit card, prepaid products, commercial payment solutions, and global automated teller machine (ATM). The company was founded by Dee Hock in 1958 and is headquartered in San Francisco, CA."
+    },{
+      "ticker": "LMT",
+      "logo": "https://s3-symbol-logo.tradingview.com/lockheed-martin--big.svg",
+      "description": "Lockheed Martin Corp. is a global security and aerospace company, which engages in the research, design, development, manufacture, integration, and sustainment of technology systems, products, and services. It operates through the following business segments: Aeronautics, Missiles and Fire Control (MFC), Rotary and Mission Systems (RMS), and Space. The Aeronautics segment research, designs, develops, manufactures, integrates, sustains, supports, and upgrades advanced military aircraft, including combat and air mobility aircraft, unmanned air vehicles, and related technologies. The MFC segment is involved in air and missile defense systems, tactical missiles and air-to-ground precision strike weapon systems, logistics, fire control systems, mission operations support, readiness, engineering support and integration services, manned and unmanned ground vehicles, and energy management solutions. The RMS segment designs, manufactures, services, and supports various military and commercial helicopters, surface ships, sea and land-based missile defense systems, radar systems, sea and air-based mission and combat systems, command and control mission solutions, cyber solutions, and simulation and training solutions. The Space segment includes the production of satellites, space transportation systems, and strategic, advanced strike, and defensive systems. The company was founded in 1912 and is headquartered in Bethesda, MD."
+    },{
+      "ticker": "BLK",
+      "logo": "https://static.cdnlogo.com/logos/b/67/blackrock.png",
+      "description": "Blackrock, Inc. engages in the provision of investment, advisory and risk management solutions. Its products include single-asset and multi-asset portfolios. The company was founded in 1988 and is headquartered in New York, NY."
+    },{
+      "ticker": "BNS",
+      "logo": "https://s3-symbol-logo.tradingview.com/bank-of-nova-scotia--big.svg",
+      "description": "The Bank of Nova Scotia engages in the provision of financial products and services including personal, commercial, corporate, and investment banking. It operates through the following segments: Canadian Banking, International Banking, Global Wealth Management, Global Banking and Markets, and Other. The Other segment includes group treasury and smaller operating segments. The company was founded on March 30, 1832 and is headquartered in Toronto, Canada."
+    },{
+      "ticker": "BNPP",
+      "logo": "https://s3-symbol-logo.tradingview.com/paribas--big.svg",
+      "description": "BNP Paribas SA engages in the provision of banking and financial services. The company operates through the following business: Investment and Protection Services (IPS), Commercial, Personal Banking, and Services (CPBS), and Corporate and Institutional Banking (CIB). The company was founded in 1822 and is headquartered in Paris, France."
+    },{
+      "ticker": "BMO",
+      "logo": "https://s3-symbol-logo.tradingview.com/bank-of-montreal--big.svg",
+      "description": "Bank of Montreal engages in the provision of banking and financial services to individuals and institutions. It operates through the following segments: Canadian Personal and Commercial Banking (Canadian P&C), United States Personal and Commercial Banking (U.S. P&C), BMO Wealth Management, BMO Capital Markets, and Corporate Services. The company was founded by Robert Armour, John C. Bush, Austin Cuvillier, George Garden, Horatio Gates, James Leslie, George Moffatt, John Richardson and Thomas A. Turner on June 23, 1817 and is headquartered in Toronto, Canada."
+    },{
+      "ticker": "BA",
+      "logo": "https://s3-symbol-logo.tradingview.com/boeing--big.svg",
+      "description": "The Boeing Co is an aerospace company, which engages in the manufacture of commercial jetliners and defense, space and security systems. It operates through the following segments: Commercial Airplanes; Defense, Space and Security; Global Services; and Boeing Capital. The Commercial Airplanes segment includes the development, production, and market of commercial jet aircraft and provides fleet support services, principally to the commercial airline industry worldwide. The Defense, Space and Security segment refers to the research, development, production and modification of manned and unmanned military aircraft and weapons systems for global strike, including fighter and combat rotorcraft aircraft and missile systems; global mobility, including tanker, rotorcraft and tilt-rotor aircraft; and airborne surveillance and reconnaissance, including command and control, battle management and airborne anti-submarine aircraft. The Global Services segment provides services to commercial and defense customers. The Boeing Capital segment seeks to ensure that Boeing customers have the financing they need to buy and take delivery of their Boeing product and manages overall financing exposure. The company was founded by William Edward Boeing on July 15, 1916 and is headquartered in Chicago, IL."
+    },{
+      "ticker": "AAPL",
+      "logo": "https://s3-symbol-logo.tradingview.com/apple--big.svg",
+      "description": "Apple, Inc engages in the design, manufacture, and sale of smartphones, personal computers, tablets, wearables and accessories, and other variety of related services. It operates through the following geographical segments: Americas, Europe, Greater China, Japan, and Rest of Asia Pacific. The Americas segment includes North and South America. The Europe segment consists of European countries, as well as India, the Middle East, and Africa. The Greater China segment comprises of China, Hong Kong, and Taiwan. The Rest of Asia Pacific segment includes Australia and Asian countries. Its products and services include iPhone, Mac, iPad, AirPods, Apple TV, Apple Watch, Beats products, Apple Care, iCloud, digital content stores, streaming, and licensing services. The company was founded by Steven Paul Jobs, Ronald Gerald Wayne, and Stephen G. Wozniak in 1976 and is headquartered in Cupertino, CA."
+    },{
+      "ticker": "AIRF",
+      "logo": "https://s3-symbol-logo.tradingview.com/air-france-klm--big.svg",
+      "description": "Air France-KLM SA engages in providing passenger and cargo air transportation services. Its services include cargo, aeronautics maintenance, and other air transport related activities, such as catering and charter services. It operates through the following business segments: Network, Maintenance, Transavia, and Other. The Network segment includes passenger network and cargo services. The Maintenance segment provides maintenance services to other airlines and customers worldwide. The Transavia segment is involved in the low-cost activities realized by Transavia. The Other segment refers to the services by the group and is not covered by the four segments mentioned. The company was founded on April 23, 1947 and is headquartered in Paris, France."
+    },{
+      "ticker": "BMWG",
+      "logo": "https://s3-symbol-logo.tradingview.com/bmw--big.svg",
+      "description": "Bayerische Motoren Werke AG engages in the manufacture and sale of automobiles and motorcycles. It operates through the following segments: Automotive, Motorcycles, Financial Services, and Other Entities. The Automotive segment develops, manufactures, assembles, and sells cars and off-road vehicles, under the following brands: BMW, MINI, and Rolls-Royce, as well as spare parts and accessories. The Motorcycles segment focuses on the premium segment. The Financial Services segment offers credit financing, leasing, and other services to retail customers. The Other Entities segment includes holding and group financing activities. The company was founded on March 6, 1916 and is headquartered in Munich, Germany."
+    },{
+      "ticker": "IMO",
+      "logo": "https://s3-symbol-logo.tradingview.com/imperial-oil--big.svg",
+      "description": "Imperial Oil Ltd. engages in the exploration, production, and sale of crude oil and natural gas. It operates through the following business segments: Upstream, Downstream, Chemical, and Corporate and Other. The Upstream segment includes the exploration and production of crude oil, natural gas, synthetic oil, and bitumen. The Downstream segment focuses on refining crude oil into petroleum products. The Chemical segment manufactures and markets hydrocarbon-based chemicals and chemical products. The Corporate and Other segment covers assets and liabilities that do not specifically relate to business segments. The company was founded on September 8, 1880 and is headquartered in Calgary, Canada."
+    },{
+      "ticker": "DBKGn",
+      "logo": "https://s3-symbol-logo.tradingview.com/deutsche-bank-ag--big.svg",
+      "description": "Deutsche Bank AG is a stock corporation company, which engages in the provision of corporate banking, investment services, private banking, and asset management. The company is classified in the Commercial Banks and Capital Markets, as per ISS ESG’s sector classification. It operates through the following segments: Corporate Bank, Investment Bank, Private Bank, Asset Management, and Corporate and Other. The Corporate Bank segment offers cash management, trade finance and lending, foreign exchange, optimization of working capital and liquidity, securing global supply chains, and distribution channels to corporate and commercial clients; correspondent banking, trust and agency, and securities services to financial institutions; and business banking services to small corporate and entrepreneur clients. The Investment Bank segment is involved in origination and advisory businesses as well as fixed-income, currency, sales, and trading, which serves corporate and institutional clients. The Private Bank segment focuses on private bank Germany, private and commercial business international, and wealth management business units, as well as the International private bank, which also caters to commercial clients. The Asset Management segment refers to the investment solutions for individual investors and institutions through the DWS Group GmbH & Co. KGaA brand. The company was founded by Adelbert Delbrück on March 10, 1870 and is headquartered in Frankfurt, Germany."
+    },{
+      "ticker": "CSIQ",
+      "logo": "https://s3-symbol-logo.tradingview.com/canadian-solar--big.svg",
+      "description": "Canadian Solar, Inc. engages in the manufacture of solar photovoltaic modules, provision of solar energy and battery storage solutions, and development of utility-scale solar and battery storage products. It operates through the CSI Solar and Global Energy segments. The CSI Solar segment designs, develops, and manufactures solar ingots, wafers, cells, modules, and other solar power and battery storage products. The Global Energy segment includes solar and battery storage project development and sale, asset management services for operational projects, sale of electricity, and investment in retained assets. The company was founded by Shawn Qu in October 2001 and is headquartered in Guelph, Canada."
+    },{
+      "ticker": "CNQ",
+      "logo": "https://s3-symbol-logo.tradingview.com/canadian-natural-resources--big.svg",
+      "description": "Canadian Natural Resources Ltd. is an oil and natural gas production company, which engages in the exploration, development, marketing, and production of crude oil and natural gas. It operates through the following segments: Oil Sands Mining & Upgrading, Midstream & Refining, and Exploration & Production. The Oil Sands Mining & Upgrading segment produces synthetic crude oil through bitumen mining and upgrading operations. The Midstream & Refining segment focuses on maintaining pipeline operations and investment. The Exploration & Production segment consists of operations in North America, largely in Western Canada, the United Kingdom portion of the North Sea, and Côte d’Ivoire and South Africa in Africa. The company was founded on November 7, 1973 and is headquartered in Calgary, Canada."
+    },{
+      "ticker": "COF",
+      "logo": "https://s3-symbol-logo.tradingview.com/capital-one--big.svg",
+      "description": "Capital One Financial Corp. operates as a financial holding company. The firm engages in the provision of financial products and services. It operates through the following segments: Credit Card, Consumer Banking and Commercial Banking. The Credit Card segment includes domestic consumer and small business card lending, and international card lending businesses. The Consumer Banking segment consists of branch-based lending and deposit gathering activities for consumers and small businesses. The Commercial Banking segment includes lending, deposit gathering and treasury management services to commercial real estate and commercial and industrial customers. The company was founded by Richard D. Fairbank on July 21, 1994, and is headquartered in McLean, VA."
+    },{
+      "ticker": "CM",
+      "logo": "https://s3-symbol-logo.tradingview.com/canadian-imperial-bank-of-commerce--big.svg",
+      "description": "Canadian Imperial Bank of Commerce is a financial institution, which engages in the provision of banking and wealth management services. It operates through the following segments: Canadian Personal and Business Banking, Canadian Commercial Banking and Wealth Management, U.S. Commercial Banking and Wealth Management, Capital Markets and Direct Financial Services, and Corporate and Other. The Canadian Personal and Business Banking segment provides financial advice, services, and solutions. The Canadian Commercial Banking and Wealth Management segment caters to middle-market companies, entrepreneurs, high-net-worth individuals, families, and asset management services to institutional investors. The U.S. Commercial Banking and Wealth Management segment includes provision of solution and services across the U.S., focusing on middle-market and mid-corporate companies, entrepreneurs, high-net-worth individuals, families, and operating personal and small business banking services in four U.S. markets. Capital Markets and Direct Financial Services segment consists of integrated global markets products and services, investment and corporate banking, and research. The Corporate and Other segment refers to the functional groups such as technology, infrastructure, innovation, risk management, people, culture and brand, finance and enterprise strategy, and other support groups. The company was founded on June 1, 1961 and is headquartered in Toronto, Canada."
+    },{
+      "ticker": "NDAQ",
+      "logo": "https://s3-symbol-logo.tradingview.com/nasdaq--big.svg",
+      "description": "Nasdaq, Inc. is a holding company, which engages in trading, clearing, exchange technology, regulatory, securities listing, information, and public and private company services. It operates through the following segments: Capital Access Platforms, Financial Technology, and Market Services. The Capital Access Platforms segment delivers liquidity, transparency, and integrity to the corporate issuer and investment community by empowering clients to effectively navigate the capital markets, achieve their sustainability goals, and drive governance excellence. The Financial Technology segment offers platforms that improve the liquidity, transparency, and integrity of the global economy by architecting and operating the markets. The Market Services segment includes equity derivative trading and clearing, cash equity trading, fixed income, currency, and commodities trading. The company was founded by Gordon S. Macklin in 1971 and is headquartered in New York, NY."
+    },{
+      "ticker": "SPCE",
+      "logo": "https://s3-symbol-logo.tradingview.com/virgin-galactic--big.svg",
+      "description": "Virgin Galactic Holdings, Inc. is an aerospace and space travel company, which engages in the manufacture of advanced air and space vehicles, and provision of spaceflight services for private individuals and researchers. It designs spaceships which can fly anyone to space safely without the need for expertise or exhaustive, time-consuming training. The company was founded on May 5, 2017 and is headquartered in Las Cruces, NM."
+    },{
+      "ticker": "VOWG_p",
+      "logo": "https://s3-symbol-logo.tradingview.com/volkswagen--big.svg",
+      "description": "Volkswagen AG engages in the business of developing vehicles and components for the brands of the group. It operates through the following segments: Passenger Cars and Light Commercial Vehicles; Commercial Vehicles; Power Engineering; and Financial Services. The Passenger Cars and Light Commercial Vehicles segment includes developing vehicles, engines, and vehicle software; producing and selling passenger cars and light commercial vehicles; and the corresponding genuine parts business. The Commercial Vehicles segment focuses on trucks, buses, corresponding genuine parts business, and related services. The Power Engineering segment is involved in large-bore diesel engines, turbomachinery, and propulsion components business. The Financial Services segment provides dealer and customer financing, leasing, banking, insurance, and fleet management services. The company was founded on May 28, 1937 and is headquartered in Wolfsburg, Germany."
+    },{
+      "ticker": "RYN",
+      "logo": "https://s3-symbol-logo.tradingview.com/rayonier-reit--big.svg",
+      "description": "Rayonier, Inc. is a real estate investment trust, which engages in investment in timberlands. It operates through the following business segments: Southern Timber, Pacific Northwest Timber, New Zealand Timber, Real Estate, and Trading. The Southern Timber, Pacific Northwest Timber and New Zealand Timber segments reflect all activities related to the harvesting of timber and other value-added activities, such as recreational licenses, within each respective geography. The Real Estate segment reflects all U.S. land sales, which are reported in the following sales categories: Improved Development, Unimproved Development, Rural, Non-Strategic and Timberlands, and Large Dispositions. The Trading segment reflects the log trading activities that support New Zealand operations. The company was founded in 1926 and is headquartered in Wildlight, FL."
+    },{
+      "ticker": "XOM",
+      "logo": "https://s3-symbol-logo.tradingview.com/exxon--big.svg",
+      "description": "Exxon Mobil Corp engages in the exploration, development, and distribution of oil, gas, and petroleum products. It operates through the following segments: Upstream, Downstream and Chemical. The Upstream segment produces crude oil and natural gas. The Downstream segment manufactures and trades petroleum products. The Chemical segment offers petrochemicals. The company was founded by John D. Rockefeller in 1882 and is headquartered in Irving, TX."
+    },{
+      "ticker": "N25",
+      "logo": "",
+      "description": ""
+    },{
+      "ticker": "OMG",
+      "logo": "https://s3-symbol-logo.tradingview.com/omai-gold-mines--big.svg",
+      "description": "Omai Gold Mines Corp. engages in the evaluation and exploration of mineral properties. Its project portfolio includes Omai gold mine in Guyana and Grenfell Property in the Kirkland Lake area. The company was founded on March 22, 1962 and is headquartered in Toronto, Canada."
+    },{
+      "ticker": "CTTN",
+      "logo": "https://s3-symbol-logo.tradingview.com/commodity/cotton--big.svg",
+      "description": "It involves the trading in which a contract buyer accepts a specific quantity of cotton usually ranging around 50000 pounds, and sold by the seller at a predetermined price on future delivery date."
+    },{
+      "ticker": "CPPR",
+      "logo": "https://s3-symbol-logo.tradingview.com/metal/copper--big.svg",
+      "description": "Copper trading involves buying and selling copper contracts or derivatives in financial markets. Traders aim to profit from price fluctuations in copper by speculating on its future value."
+    },{
+      "ticker": "USCCA",
+      "logo": "https://s3-symbol-logo.tradingview.com/cocoa--big.svg",
+      "description": "Cocoa/USD is a commodity pair that expresses the relationship between cocoa beans and the US dollar. The instrument provides traders and investors access to cocoa bean trading without needing to store and transport physical raw materials. Cocoa is a highly liquid commodity."
+    },{
+      "ticker": "USCFE",
+      "logo": "https://s3-symbol-logo.tradingview.com/commodity/coffee--big.svg",
+      "description": "When you trade coffee, it's important to remember this is a 'soft' agricultural commodity rather than a hard commodity that's mined. Soft commodities like coffee have a distinct place in the financial markets, with coffee futures the most commonly traded on the Intercontinental Exchange (ICE)."
+    },{
+      "ticker": "SOY",
+      "logo": "https://s3-symbol-logo.tradingview.com/commodity/soybean--big.svg",
+      "description": "Overview. Soybean (Glycine max) is called Golden Bean. The plant is classed as an oilseed and is an important global crop. The processed soybean is the largest source of protein feed and second-largest source of vegetable oil in the world."
+    },{
+      "ticker": "CORN",
+      "logo": "https://s3-symbol-logo.tradingview.com/commodity/corn--big.svg",
+      "description": "Corn futures are the most liquid and active market in grains, with 350,000 contracts traded per day."
+    },{
+      "ticker": "WHEATMAY24",
+      "logo": "https://s3-symbol-logo.tradingview.com/commodity/wheat--big.svg",
+      "description": "Wheat is one of the world's most commonly traded commodities. It is used in a variety of products, from bread and pasta to beer, ethanol and animal feed. The trade of wheat involves a complex network of farmers, traders, processors, shippers, brokers and consumers who interact in global markets."
+    },{
+      "ticker": "SUG",
+      "logo": "https://s3-symbol-logo.tradingview.com/commodity/sugar--big.svg",
+      "description": "What are sugar commodities? Sugar commodities include various types of sugars such as white sugar, raw sugar (beet, cane, J-SPEC), crystal sugar, as well as related products like glucose, fructose, molasses, ethanol, and isoglucose, used in food production, beverages, and biofuels."
+    },{
+      "ticker": "ABT",
+      "logo": "https://s3-symbol-logo.tradingview.com/abbott--big.svg",
+      "description": "Abbott Laboratories engages in the discovery, development, manufacture, and sale of health care products. It operates through the following business segments: Established Pharmaceutical Products, Diagnostic Products, Nutritional Products, and Medical Devices. The Established Pharmaceutical Products segment refers to the international sales of a line of branded generic pharmaceutical products. The Diagnostic Products segment markets diagnostic systems and tests for blood banks, hospitals, commercial laboratories, and alternate-care testing sites. The Nutritional Products segment caters to the worldwide sales of adult and pediatric nutritional products. The Medical Devices segment includes electrophysiology, heart failure, vascular and structural heart devices for the treatment of cardiovascular diseases, and diabetes care products for people with diabetes, as well as neuromodulation devices for the management of chronic pain and movement disorders. The company was founded by Wallace Calvin Abbott in 1888 and is headquartered in Abbott Park, IL."
+    },{
+      "ticker": "ADBE",
+      "logo": "https://s3-symbol-logo.tradingview.com/adobe--big.svg",
+      "description": "Adobe, Inc. engages in the provision of digital marketing and media solutions. It operates through the following segments: Digital Media, Digital Experience, and Publishing and Advertising. The Digital Media segment offers creative cloud services, which allow members to download and install the latest versions of products, such as Adobe Photoshop, Adobe Illustrator, Adobe Premiere Pro, Adobe Photoshop Lightroom and Adobe InDesign, as well as utilize other tools, such as Adobe Acrobat. The Digital Experience segment provides solutions, including analytics, social marketing, targeting, media optimization, digital experience management, and cross-channel campaign management, as well as premium video delivery and monetization. The Publishing and Advertising segment includes legacy products and services for eLearning solutions, technical document publishing, web application development, and high-end printing. The company was founded by Charles M. Geschke and John E. Warnock in December 1982 and is headquartered in San Jose, CA."
+    },{
+      "ticker": "AIG",
+      "logo": "https://s3-symbol-logo.tradingview.com/american-international--big.svg",
+      "description": "American International Group, Inc. is a global insurance organization, which provides property casualty insurance, offering a range of products, including liability, financial lines, property, global specialty, personal lines and accident and health that help businesses, individuals and jurisdictions to protect their assets and manage risks through AIG operations and network partners. It operates through the following segments: General Insurance and Other Operations. The General Insurance segment consists of insurance businesses in North America and International business areas. The Other Operations segment covers income from assets held by the company and other corporate subsidiaries. The company was founded by Cornelius Vander Starr in 1919 and is headquartered in New York, NY."
+    },{
+      "ticker": "AMD",
+      "logo": "https://s3-symbol-logo.tradingview.com/advanced-micro-devices--big.svg",
+      "description": "Advanced Micro Devices, Inc engages in the provision of semiconductor businesses. It operates through the following segments: Computing & Graphics, and Enterprise, Embedded and Semi-Custom. The Computing and Graphics segment includes desktop and notebook processors and chipsets, discrete and integrated graphics processing units, data center and professional GPUs and development services. The Enterprise, Embedded and Semi-Custom segment includes server and embedded processors, semi-custom System-on-Chip products, development services and technology for game consoles. The company was founded by W. J. Sanders III on May 1, 1969 and is headquartered in Santa Clara, CA."
+    },{
+      "ticker": "AMGN",
+      "logo": "https://s3-symbol-logo.tradingview.com/amgen--big.svg",
+      "description": "Amgen, Inc. is a biotechnology company, which engages in the discovery, development, manufacture, and marketing of human therapeutics. It operates through Human Therapeutics segment. The company was founded by William K. Bowes, Jr., Franklin Pitcher Johnson, Jr., George B. Rathmann, and Joseph Rubinfeld on April 8, 1980 and is headquartered in Thousand Oaks, CA."
+    },{
+      "ticker": "AMT",
+      "logo": "https://s3-symbol-logo.tradingview.com/american-tower--big.svg",
+      "description": "American Tower Corp. provides real estate investment services, and owns, operates, and develops multi-tenant real estate properties. It offers leasing of space on communications sites to wireless service providers, radio and television broadcast companies. It operates through the following segments: U.S. and Canada, Asia-Pacific, Africa, Europe, Latin America, and Data Centers. The company was founded in 1995 and is headquartered in Boston, MA."
+    },{
+      "ticker": "AVGO",
+      "logo": "https://s3-symbol-logo.tradingview.com/broadcom--big.svg",
+      "description": "Broadcom Inc. is a global technology company, which designs, develops, and supplies semiconductors and infrastructure software solutions. It operates through the Semiconductor Solutions and Infrastructure Software segments. The Semiconductor Solutions segment refers to product lines and intellectual property licensing. The Infrastructure Software segment relates to mainframe, distributed and cyber security solutions, and the FC SAN business. The company was founded in 1961 and is headquartered in Palo Alto, CA."
+    },{
+      "ticker": "BK",
+      "logo": "https://s3-symbol-logo.tradingview.com/bank-of-new-york-mellon--big.svg",
+      "description": "The Bank of New York Mellon Corp. is a bank holding company, which engages in the provision of financial services. It operates through the following segments: Securities Services, Market and Wealth Services, Investment and Wealth Management, and Other segment. The Securities Services segment includes Asset Servicing business, which provides global custody, fund accounting, integrated middle-office solutions, transfer agency and data and analytics solutions. The Market and Wealth Services segment comprises industry leaders pershing and clearance and collateral management, and treasury services business. The Investment and Wealth Management segment provides services to institutional and retail investors, as well as investment management, wealth and estate planning. The Other segment which includes the leasing portfolio, corporate treasury activities, derivatives and other trading activity. The company was founded by Alexander Hamilton on June 9, 1784 and is headquartered in New York, NY."
+    },{
+      "ticker": "BKNG",
+      "logo": "https://s3-symbol-logo.tradingview.com/booking--big.svg",
+      "description": "Booking Holdings, Inc. engages in the provision of online travel and related solutions. The company offers services through the following brands: Booking.com, KAYAK, Priceline, Agoda, Rentalcars.com, and OpenTable. It provides accommodation reservations including hotels, hostels, apartments, vacation rentals, and other properties. The company was founded by Jay Scott Walker on July 18, 1997, and is headquartered in Norwalk, CT."
+    },{
+      "ticker": "BMY",
+      "logo": "https://s3-symbol-logo.tradingview.com/bristol-myers-squibb--big.svg",
+      "description": "Bristol Myers Squibb Co. engages in the discovery, development, licensing, manufacture, marketing, distribution, and sale of biopharmaceutical products. It offers small molecules, products produced from biological processes called biologics, and chimeric antigen receptor (CAR-T) cell therapies. The company was founded in August 1933 and is headquartered in Princeton, NJ."
+    },{
+      "ticker": "CHTR",
+      "logo": "https://s3-symbol-logo.tradingview.com/charter--big.svg",
+      "description": "Charter Communications, Inc. engages in providing broadband communications services. Its services include Spectrum TV, Spectrum Internet, and Spectrum Voice. It offers business-to-business Internet access, data networking, business telephone, video and music entertainment services, and wireless backhaul. Its advertising sales division, Spectrum Reach, offers local, regional, and national businesses the opportunity to advertise in individual and multiple service areas on cable television networks and advanced advertising platforms. The company was founded in 1993 and is headquartered in Stamford, CT."
+    },{
+      "ticker": "CL",
+      "logo": "https://s3-symbol-logo.tradingview.com/crude-oil--big.svg",
+      "description": "Crude Oil is a naturally occurring liquid fossil fuel resulting from plants and animals buried underground and exposed to extreme heat and pressure. Crude oil is one of the most demanded commodities and prices have significantly increased in recent times. Two major benchmarks for pricing crude oil are the United States' WTI (West Texas Intermediate) and United Kingdom's Brent. The differences between WTI and Brent include not only price but oil type as well, with WTI producing crude oil with a different density and sulfur content. The demand for crude oil is dependent on global economic conditions as well as market speculation. Crude oil prices are commonly measured in USD. Although there have been discussions of replacing the USD with another trade currency for crude oil, no definitive actions have been taken."
+    },{
+      "ticker": "CMCSA",
+      "logo": "https://s3-symbol-logo.tradingview.com/comcast--big.svg",
+      "description": "Comcast Corp is a media, entertainment, and communications company, which engages in the provision of video, Internet, and phone services. It operates through the following segments: Cable Communications, Cable Networks, Broadcast Television, Filmed Entertainment, Theme Parks and Sky. The Cable Communications segment provides video, Internet, voice, and security and automation services under the Xfinity brand. The Cable Networks segment consists of national cable networks, regional sports, news networks, international cable networks, and cable television studio production operations. The Broadcast Television segment includes NBC and Telemundo broadcast networks. The Filmed Entertainment segment involves in the production, acquisition, marketing, and distribution of filmed entertainment. The Theme Parks segment consists of Universal theme parks in Orlando, Florida; Hollywood, California; and Osaka, Japan. The Sky segment consists of the operations of Sky, one of Europe's entertainment companies, which primarily includes a direct-to-consumer business, providing video, high-speed internet, voice and wireless phone services, and a content business, operating entertainment networks, the Sky News broadcast network and Sky Sports networks. The company was founded by Ralph J. Roberts in 1963 and is headquartered in Philadelphia, PA."
+    },{
+      "ticker": "COP",
+      "logo": "https://s3-symbol-logo.tradingview.com/conocophillips--big.svg",
+      "description": "ConocoPhillips operates as an exploration and production company, which engages in the exploration, production, transport, and marketing of crude oil, bitumen, and natural gas. It operates through the following geographical segments: Alaska, Lower 48, Canada, Europe, Middle East, and North Africa, Asia Pacific, and Other International. The Alaska segment explores for, produces, transports, and markets crude oil, natural gas, and natural gas liquids. The Lower 48 segment operates in the United States and the Gulf of Mexico. The Canada segment refers to oil sands development in the Athabasca Region of northeastern Alberta and a liquids-rich unconventional play in western Canada. The Europe, Middle East, and North Africa segment includes operations and exploration activities in Norway, the United Kingdom, and Libya. The Asia Pacific segment focuses on explorations and product operations in China, Indonesia, Malaysia, and Australia. The Other International segment handles exploration activities in Columbia and Argentina. The company was founded by Isaac Elder Blake on November 25, 1875 and is headquartered in Houston, TX."
+    },{
+      "ticker": "COST",
+      "logo": "https://s3-symbol-logo.tradingview.com/costco-wholesale--big.svg",
+      "description": "Costco Wholesale Corp. engages in the provision of operation of membership warehouses through wholly owned subsidiaries. It operates through the following geographical segments: United States, Canada, and Other International Operations. The company was founded by James D. Sinegal and Jeffrey H. Brotman in 1983 and is headquartered in Issaquah, WA."
+    },{
+      "ticker": "CRM",
+      "logo": "https://s3-symbol-logo.tradingview.com/salesforce--big.svg",
+      "description": "Salesforce, Inc. engages in the design and development of cloud-based enterprise software for customer relationship management. Its solutions include sales force automation, customer service and support, marketing automation, digital commerce, community management, collaboration, industry-specific solutions, and salesforce platform. The firm also provides guidance, support, training, and advisory services. The company was founded by Marc Russell Benioff and Parker Harris in 1999 and is headquartered in San Francisco, CA."
+    },{
+      "ticker": "CSCO",
+      "logo": "https://s3-symbol-logo.tradingview.com/cisco--big.svg",
+      "description": "Cisco Systems, Inc engages in the design, manufacture, and sale of Internet Protocol based networking products and services related to the communications and information technology industry. The firm operates through the following geographical segments: the Americas, EMEA, and APJC. Its product comprises of the following categories: Switches, Routers, Wireless, Network Management Interfaces and Modules, Optical Networking, Access Points, Outdoor and Industrial Access Points, Next-Generation Firewalls, Advanced Malware Protection, VPN Security Clients, Email, and Web Security. The company was founded by Sandra Lerner and Leonard Bosack on December 10, 1984 and is headquartered in San Jose, CA."
+    },{
+      "ticker": "CVS",
+      "logo": "https://s3-symbol-logo.tradingview.com/cvs-health--big.svg",
+      "description": "CVS Health Corp. is a health solutions company, which engages in the provision of healthcare services. It operates through the following segments: Health Care Benefits, Health Services, Pharmacy and Consumer Wellness, and Corporate and Other. The Health Care Benefits segment operates as a health care benefits provider. The Health Services segment offers a full range of PBM solutions, delivers health care services in its medical clinics, virtually, and in the home. The Pharmacy & Consumer Wellness segment dispenses prescriptions in its retail pharmacies and through its infusion operations. The Corporate and Other Segment is involved in management and administrative expenses. The company was founded by Stanley P. Goldstein and Ralph Hoagland in 1963 and is headquartered in Woonsocket, RI."
+    },{
+      "ticker": "CVX",
+      "logo": "https://s3-symbol-logo.tradingview.com/chevron--big.svg",
+      "description": "Chevron Corp. engages in the provision of administrative, financial management, and technology support for energy and chemical operations. It operates through the Upstream and Downstream segments. The Upstream segment consists of the exploration, development, and production of crude oil and natural gas, the liquefaction, transportation, and regasification associated with liquefied natural gas, the transporting of crude oil by major international oil export pipelines, the processing, transporting, storage, and marketing of natural gas, and a gas-to-liquids plant. The Downstream segment consists of the refining of crude oil into petroleum products, the marketing of crude oil and refined products, the transporting of crude oil and refined products by pipeline, marine vessel, motor equipment, and rail car, and the manufacturing and marketing of commodity petrochemicals and plastics for industrial uses and fuel & lubricant additives. The company was founded in 1906 and is headquartered in San Ramon, CA."
+    },{
+      "ticker": "DE",
+      "logo": "https://s3-symbol-logo.tradingview.com/deere--big.svg",
+      "description": "Deere & Co. engages in the manufacture and distribution of equipment used in agriculture, construction, forestry, and turf care. It operates through the following segments: Agriculture and Turf, Construction and Forestry, and Financial Services. The Agriculture and Turf segment focuses on the distribution and manufacture of a full line of agriculture and turf equipment and related service parts. The Construction and Forestry segment offers machines and service parts used in construction, earthmoving, road building, material handling and timber harvesting. The Financial Services segment finances sales and leases by John Deere dealers of new and used agriculture and turf equipment and construction and forestry equipment. The company was founded by John Deere in 1837 and is headquartered in Moline, IL."
+    },{
+      "ticker": "DHR",
+      "logo": "https://s3-symbol-logo.tradingview.com/danaher--big.svg",
+      "description": "Danaher Corp. engages in the design, manufacture, and marketing of professional, medical, industrial, and commercial products and services. It operates through the following segments: Biotechnology, Life Sciences, Diagnostics, and Environmental and Applied Solutions. The Biotechnology segment includes the bioprocessing and discovery and medical businesses and offers a range of tools, consumables, and services. The Life Sciences segment offers a range of instruments and consumables to study the basic building blocks of life, including DNA and RNA. The Diagnostics segment offers clinical instruments, reagents, consumables, software, and services used to diagnose disease and make treatment decisions. The Environmental and Applied Solution segment offers products and services that help protect important resources and keep global food and water supplies safe. The company was founded by Steven M. Rales and Mitchell P. Rales in 1984 and is headquartered in Washington, DC."
+    },{
+      "ticker": "DOW",
+      "logo": "https://s3-symbol-logo.tradingview.com/dow--big.svg",
+      "description": "Dow, Inc. is a materials science company, which engages in the development of innovative solutions. It operates through the following segments: Packaging and Specialty Plastics, Industrial Intermediates and Infrastructure, and Performance Materials and Coatings. The Packaging and Specialty Plastics segment consists of hydrocarbons and energy and packaging and specialty plastics. The Industrial Intermediates and Infrastructure segment covers the industrial solutions and polyurethanes and construction chemicals. The Performance Materials and Coatings segment includes coatings and performance monomers and consumer solutions. The company was founded in 1897 and is headquartered in Midland, MI."
+    },{
+      "ticker": "DUK",
+      "logo": "https://s3-symbol-logo.tradingview.com/duke-energy--big.svg",
+      "description": "Duke Energy Corp. engages in the distribution of natural gas and energy related services. It operates through the following segments: Electric Utilities and Infrastructure, Gas Utilities and Infrastructure, and Other. The Electric Utilities and Infrastructure segment conducts operations in regulated electric utilities in the Carolinas, Florida and the Midwest. The Gas Utilities and Infrastructure segment focuses on Piedmont, natural gas local distribution companies in Ohio and Kentucky, and natural gas storage and midstream pipeline investments. The Other segment includes interest expense on holding company debt, unallocated corporate costs, and Bison which is a wholly owned captive insurance company. The company was founded on April 30, 1904 and is headquartered in Charlotte, NC."
+    },{
+      "ticker": "EMR",
+      "logo": "https://s3-symbol-logo.tradingview.com/emerson--big.svg",
+      "description": "Emerson Electric Co. is a global technology and software company, which engages in the provision of solutions. It operates through the following segments: Final Control, Measurement and Analytical, Discrete Automation, Safety and Productivity, Intelligent Devices, and Software and Control. The Final Control segment focuses on providing control, isolation, shutoff, pressure relief, pressure safety valves, actuators, and regulators for process and hybrid industries. The Measurement and Analytical segment involves the instrumentation measuring the physical properties of liquids, gases, pressure, temperature, level, flow, acoustics, corrosion, pH, conductivity, water quality, toxic gases, and flame. The Discrete Automation segment includes solenoid, pneumatic, valve position indicators, pneumatic cylinders and actuators, air preparation equipment, pressure and temperature switches, electric linear motion solutions, programmable automation control systems and software, electrical distribution equipment, and materials joining solutions. The Safety and Productivity segment consists of pipe-working tools: pipe wrenches, pipe cutters, pipe threading and roll grooving equipment, battery hydraulic tools for press connections, drain cleaners, tubing tools and diagnostic systems, including sewer inspection cameras and locating equipment. The Software and Control segment processes by collecting and analyzing information from measurement devices in the plant and using that information to adjust valves, pumps, motors, drives, and other control hardware. The company was founded by Charles Meston and Alexander Meston on September 24, 1890, and is headquartered in St. Louis, MO."
+    },{
+      "ticker": "F",
+      "logo": "https://s3-symbol-logo.tradingview.com/ford--big.svg",
+      "description": "Ford Motor Co. engages in the manufacture, distribution, and sale of automobiles. It operates through the following three segments: Automotive, Mobility, and Ford Credit. The Automotive segment engages in developing, manufacturing, marketing and servicing of Ford cars, Lincoln vehicles. The Mobility segment includes Ford Smart Mobility LLC and autonomous vehicles business. The Ford Credit segment comprises Ford Credit business on a consolidated basis, which is primarily vehicle-related financing and leasing activities. The company was founded by Henry Ford on June 16, 1903 and is headquartered in Dearborn, MI."
+    },{
+      "ticker": "FDX",
+      "logo": "https://s3-symbol-logo.tradingview.com/fedex--big.svg",
+      "description": "FedEx Corp. is a holding company, which engages in the provision of transportation, e-commerce, business services, and business solutions. It operates through the following segments: FedEx Express, FedEx Ground, FedEx Freight, FedEx Services, and Corporate, Other and Eliminations. The FedEx Express segment offers transportation and delivery services. The FedEx Ground segment provides small-package ground delivery services. The FedEx Freight segment refers to freight transportation services to business and residences. The FedEx Services segment includes sales, marketing, information technology, communications, customer service, technical support, billing and collection services, and certain back-office functions that support the company's operating segments. The Corporate, Other, and Eliminations segment is involved in the corporate headquarters costs for executive officers and certain legal and finance functions, as well as certain other costs and credits not attributed to the firm's core business. The company was founded by Frederick Wallace Smith on June 18, 1971, and is headquartered in Memphis, TN."
+    },{
+      "ticker": "GD",
+      "logo": "https://s3-symbol-logo.tradingview.com/general-dynamics--big.svg",
+      "description": "General Dynamics Corp. is a global aerospace and defense company, which engages in design, engineering, and manufacturing to deliver solutions. It operates through the following business segments: Aerospace, Marine Systems, Combat Systems, and Technologies. The Aerospace segment includes the production of business jets, technology aircraft, repair, support and completion services. The Marine Systems segment involves the design and building of nuclear-powered submarines, surface combatant, and auxiliary ship design and construction. The Combat Systems segment focuses on manufacturing and integrating land combat solutions, wheeled and tracked combat vehicles, weapons systems and munitions. The Technologies segment consists of services, technologies, and products for electronic hardware with its software. The company was founded on February 21, 1952 and is headquartered in Reston, VA."
+    },{
+      "ticker": "GILD",
+      "logo": "https://s3-symbol-logo.tradingview.com/gilead--big.svg",
+      "description": "Gilead Sciences, Inc. is a biopharmaceutical company, which engages in the research, development, and commercialization of medicines in areas of unmet medical need. The firm's primary areas of focus include human immunodeficiency virus, acquired immunodeficiency syndrome, liver diseases, hematology, oncology, and inflammation and respiratory diseases. It offers antiviral products under Harvoni, Genvoya, Epclusa, Truvada, Atripla, Descovy, Stribild, Viread, Odefsey, Complera/Eviplera, Sovaldi, and Vosevi brands. The company was founded by Michael L. Riordan on June 22, 1987 and is headquartered in Foster City, CA."
+    },{
+      "ticker": "GM",
+      "logo": "https://s3-symbol-logo.tradingview.com/general-motors--big.svg",
+      "description": "General Motors Co. engages in the designing, manufacturing, and selling of cars, trucks and automobile parts. It also provides automotive financing services through General Motors Financial Company, Inc. The firm operates through the following segments: GM North America, GM International, Cruise and GM Financial. The company sells vehicles under the Chevrolet, Cadillac, Baojun, Buick, GMC, Holden, Jiefang, Wuling, Maven, and OnStar brands. General Motors was founded by William C. Durant on September 16, 1908 and is headquartered in Detroit, MI."
+    },{
+      "ticker": "GOOG",
+      "logo": "https://s3-symbol-logo.tradingview.com/leverage-shares--big.svg",
+      "description": "Alphabet, Inc is a holding company, which engages in the business of acquisition and operation of different companies. It operates through the Google and Other Bets segments. The Google segment includes its main Internet products such as ads, Android, Chrome, hardware, Google Cloud, Google Maps, Google Play, Search, and YouTube. The Other Bets segment consists of businesses such as Access, Calico, CapitalG, GV, Verily, Waymo, and X. The company was founded by Lawrence E. Page and Sergey Mikhaylovich Brin on October 2, 2015 and is headquartered in Mountain View, CA."
+    },{
+      "ticker": "HD",
+      "logo": "https://s3-symbol-logo.tradingview.com/home-depot--big.svg",
+      "description": "The Home Depot, Inc. engages in the sale of building materials and home improvement products. Its products include building materials, home improvement products, lawn and garden products and decor products. The firm operates through the following geographical segments: U.S., Canada and Mexico. It offers home improvement installation services, and tool and equipment rental. The company was founded by Bernard Marcus, Arthur M. Blank, Kenneth Gerald Langone and Pat Farrah on June 29, 1978 and is headquartered at Atlanta, GA."
+    },{
+      "ticker": "HON",
+      "logo": "https://s3-symbol-logo.tradingview.com/honeywell--big.svg",
+      "description": "Honeywell International, Inc. is a software industrial company, which offers industry specific solutions to aerospace and automotive products and services. It operates through the following segments: Aerospace, Honeywell Building Technologies, Performance Materials and Technologies, Safety and Productivity Solutions, and Corporate and All Other. The company was founded by Albert M. Butz in 1906 and is headquartered in Charlotte, NC."
+    },{
+      "ticker": "INTC",
+      "logo": "https://s3-symbol-logo.tradingview.com/intel--big.svg",
+      "description": "Intel Corporation engages in the design, manufacture, and sale of computer products and technologies. It delivers computer, networking, data storage, and communications platforms. The firm operates through the following segments: Client Computing Group (CCG), Data Center Group (DCG), Internet of Things Group (IOTG), Non-Volatile Memory Solutions Group (NSG), Programmable Solutions (PSG), and All Other. The CCG segment consists of platforms designed for notebooks, 2-in-1 systems, desktops, tablets, phones, wireless and wired connectivity products, and mobile communication components. The DCG segment includes workload-optimized platforms and related products designed for enterprise, cloud, and communication infrastructure market. The IOTG segment offers compute solutions for targeted verticals and embedded applications for the retail, manufacturing, health care, energy, automotive, and government market segments. The NSG segment constitutes of NAND flash memory products primarily used in solid-state drives. The PSG segment contains programmable semiconductors and related products for a broad range of markets, including communications, data center, industrial, military, and automotive. The All Other segment consists of results from other non-reportable segment and corporate-related charges. The company was founded by Robert Norton Noyce and Gordon Earle Moore on July 18, 1968 and is headquartered in Santa Clara, CA."
+    },{
+      "ticker": "INTU",
+      "logo": "https://s3-symbol-logo.tradingview.com/intuit--big.svg",
+      "description": "Intuit, Inc. engages in the provision of business and financial management solutions. It operates through the following segments: Small Business and Self-Employed, Consumer, Credit Karma, and ProTax. The Small Business and Self-Employed segment offers QuickBooks financial and business management online services and desktop software, payroll solutions, payment processing solutions, and financing for small businesses. The Consumer segment includes do-it-yourself and assisted TurboTax income tax preparation products and services. The Credit Karma segment serves consumers with a personal finance platform that provides personalized recommendations of credit cards, home, auto and personal loans, and insurance products, and online savings and checking accounts. The ProTax segment refers to the professional accountants in the U.S. and Canada, who are essential to both small business success and tax preparation and filing. The company was founded by Scott D. Cook and Thomas A. Proulx in March 1983 and is headquartered in Mountain View, CA."
+    },{
+      "ticker": "JNJ",
+      "logo": "https://s3-symbol-logo.tradingview.com/johnson-and-johnson--big.svg",
+      "description": "Johnson & Johnson is a holding company, which engages in the research and development, manufacture and sale of products in the health care field. It operates through the following segments: Consumer Health, Pharmaceutical, and Medical Devices. The Consumer Health segment includes products used in the baby care, oral care, beauty, over-the-counter pharmaceutical, women's health, and wound care markets. The Pharmaceutical segment focuses on therapeutic areas, such as immunology, infectious diseases, neuroscience, oncology, pulmonary hypertension, and cardiovascular & metabolic diseases. The Medical Devices segment offers products used in the orthopedic, surgery, cardiovascular & neurovascular, and eye health fields. The company was founded by Robert Wood Johnson I, James Wood Johnson and Edward Mead Johnson Sr. in 1886 and is headquartered in New Brunswick, NJ."
+    },{
+      "ticker": "KHC",
+      "logo": "https://s3-symbol-logo.tradingview.com/kraft-heinz--big.svg",
+      "description": "The Kraft Heinz Co. engages in the manufacture and market of food and beverage products. It operates through the North America and International geographical segments. The company was founded on July 2, 2015, and is headquartered in Pittsburgh, PA."
+    },{
+      "ticker": "KO",
+      "logo": "https://s3-symbol-logo.tradingview.com/coca-cola--big.svg",
+      "description": "The Coca-Cola Co is the nonalcoholic beverage company, which engages in the manufacture, market, and sale of non-alcoholic beverages which include sparkling soft drinks, water, enhanced water and sports drinks, juice, dairy and plant-based beverages, tea and coffee and energy drinks. Its brands include Coca-Cola, Diet Coke, Coca-Cola Zero, Fanta, Sprite, Minute Maid, Georgia, Powerade, Del Valle, Schweppes, Aquarius, Minute Maid Pulpy, Dasani, Simply, Glaceau Vitaminwater, Bonaqua, Gold Peak, Fuze Tea, Glaceau Smartwater, and Ice Dew. It operates through the following segments: Europe, Middle East and Africa, Latin America, North America, Asia Pacific, Bottling Investments and Global Ventures. The company was founded by Asa Griggs Candler in 1886 and is headquartered in Atlanta, GA."
+    },{
+      "ticker": "LLY",
+      "logo": "https://s3-symbol-logo.tradingview.com/eli-lilly--big.svg",
+      "description": "Eli Lilly & Co. engages in the discovery, development, manufacture, and sale of pharmaceutical products. The firm's products consist of diabetes, oncology, immunology, neuroscience, and other products and therapies. The company was founded by Eli Lilly in May 1876 and is headquartered in Indianapolis, IN."
+    },{
+      "ticker": "LOW",
+      "logo": "https://s3-symbol-logo.tradingview.com/lowe-s--big.svg",
+      "description": "Lowe's Companies, Inc. engages in the retail sale of home improvement products. The firm offers products for maintenance, repair, remodeling, home decorating, and property maintenance. It also provides home improvement products in the following categories: appliances, seasonal & outdoor living, lumber, lawn & garden, kitchens & bath, hardware, building materials, millwork, paint, rough plumbing, tools, electrical, flooring, and décor. The company was founded in 1946 and is headquartered in Mooresville, NC."
+    },{
+      "ticker": "MDLZ",
+      "logo": "https://s3-symbol-logo.tradingview.com/mondelez--big.svg",
+      "description": "Mondelez International, Inc. engages in the manufacture and marketing of snack food and beverage products. Its products include beverages, biscuits, chocolate, gum and candy, cheese and groceries, and meals. Its brands include 5Star, 7Days, Alpen Gold, Barni, Belvita, Bournvita, Cadbury, Cadbury Dairy Milk, Chips Ahoy! Clif, Clorets, Club Social, Côte d'Or, Daim, Enjoy Life Foods, Freia, Grenade, Halls, Honey Maid, Hu, Kinh Do, Lacta, Lu, Marabou, Maynards Bassett’s, Mikado, Milka, Oreo, Perfect Snacks, Philadelphia, Prince, Ritz, Royal, Sour Patch Kids, Stride, Tang, Tate’s Bake Shop, Tiger, Toblerone, Triscuit, TUC, and Wheat Thins. It operates through the following geographical segments: Latin America, Asia, Middle East, and Africa, Europe, and North America. The company was founded by James Lewis Kraft in 1903 is headquartered in Chicago, IL."
+    },{
+      "ticker": "MDT",
+      "logo": "https://s3-symbol-logo.tradingview.com/medtronic--big.svg",
+      "description": "Medtronic Plc is a medical technology company, which engages in the development, manufacture, distribution, and sale of device-based medical therapies and services. It operates through the following segments: Cardiovascular Porrtfolio, Neuroscience Portfolio, Medical Surgical Portfolio, and Diabetes Operating Unit. The Cardiovascular Portfolio segment includes products for the diagnosis, treatment, and management of cardiac rhythm disorders and cardiovascular disease. The Neuroscience Portfolio is made up of cranial and spinal technologies, specialty therapies, and neuromodulation divisions. The Medical Surgical Portfolio is comprised of surgical innovations and respiratory, gastrointestinal, and renal divisions. The Diabetes Group segment offers insulin pumps, continuous glucose monitoring systems, and insulin pump consumables. The company was founded in 1949 and is headquartered in Dublin, Ireland."
+    },{
+      "ticker": "MMM",
+      "logo": "https://s3-symbol-logo.tradingview.com/3m--big.svg",
+      "description": "3M Co. is a technology company, which manufactures industrial, safety, and consumer products. It operates through the following segments: Safety and Industrial, Transportation and Electronics, Health Care, Consumer, and Corporate and Unallocated. The Safety and Industrial segment consists of personal safety, industrial adhesives and tapes, abrasives, closure and masking systems, electrical markets, automotive aftermarket, and roofing granules. The Transportation and Electronics segment includes electronics, automotive and aerospace, commercial solutions, advanced materials, and transportation safety. The Health Care segment offers medical and surgical supplies, skin health and infection prevention products, oral care solutions, separation and purification sciences, health information systems, inhalation and transdermal drug delivery systems, and food safety products. The Consumer segment covers consumer healthcare, home care, home improvement, and stationery and office products, such as consumer bandages, braces, supports, respirators, cleaning products, retail abrasives, picture hanging, and consumer air quality solutions. The Corporate and Unallocated segment refers to special items and other corporate expense-net. The company was founded by Henry S. Bryan, Hermon W. Cable, John Dwan, William A. McGonagle, and J. Danley Budd in 1902 and is headquartered in St. Paul, MN."
+    },{
+      "ticker": "MO",
+      "logo": "https://s3-symbol-logo.tradingview.com/altria--big.svg",
+      "description": "Altria Group, Inc. is a holding company, which engages in the manufacture and sale of cigarettes in the United States. It operates through the following segments: Smokeable Products, Oral Tobacco Products, and All Other. The Smokeable Products segment consists of cigarettes manufactured and sold by PM USA, and machine-made large cigars and pipe tobacco manufactured and sold by Middleton. The Oral Tobacco Products segment includes MST and snus products manufactured and sold by USSTC, and oral nicotine pouches manufactured and sold by Helix. The All Other segment refers to the financial results of NJOY, Helix ROW, and the IQOS System heated tobacco business. The company was founded in 1919 and is headquartered in Richmond, VA."
+    },{
+      "ticker": "MRK",
+      "logo": "https://s3-symbol-logo.tradingview.com/merck-and-co--big.svg",
+      "description": "Merck & Co., Inc. is a health care company, which engages in the provision of health solutions through its prescription medicines, vaccines, biologic therapies, animal health, and consumer care products. It operates through the following segments: Pharmaceutical, Animal Health, and Other. The Pharmaceutical segment includes human health pharmaceutical and vaccine products. The Animal Health segment discovers, develops, manufactures, and markets animal health products, such as pharmaceutical and vaccine products, for the prevention, treatment and control of disease in livestock, and companion animal species. The Other segment consists of sales for the non-reportable segments of healthcare services. The company was founded in 1891 and is headquartered in Rahway, NJ."
+    },{
+      "ticker": "NEE",
+      "logo": "https://s3-symbol-logo.tradingview.com/nextera-energy--big.svg",
+      "description": "NextEra Energy, Inc. engages in the provision of renewable energy. It operates through the following segments: FPL and NEER. The FPL segment involves the generation, transmission, distribution, and sale of electric energy in Florida. The NEER segment produces electricity from clean and renewable sources, including wind and solar. The company was founded on December 28, 1925 and is headquartered in Juno Beach, FL."
+    },{
+      "ticker": "NKE",
+      "logo": "https://s3-symbol-logo.tradingview.com/nike--big.svg",
+      "description": "NIKE, Inc engages in the design, development, marketing, and sale of athletic footwear, apparel, accessories, equipment, and services. It operates through the following segments: North America; Europe, Middle East & Africa; Greater China; Asia Pacific & Latin America; Global Brand Divisions; Converse; and Corporate. The North America; Europe, Middle East & Africa; Greater China; and Asia Pacific & Latin America segments refers to the design, development, marketing, and selling of athletic footwear, apparel, and equipment. The Global Brand Divisions represents NIKE Brand licensing businesses. The Converse segment designs, markets, licenses, and sells casual sneakers, apparel, and accessories. The Corporate segment consists of unallocated general and administrative expenses. The company was founded by William Jay Bowerman and Philip H. Knight on January 25, 1964 and is headquartered in Beaverton, OR."
+    },{
+      "ticker": "ORCL",
+      "logo": "https://s3-symbol-logo.tradingview.com/oracle--big.svg",
+      "description": "Oracle Corp. engages in the provision of products and services that address aspects of corporate information technology environments, including applications and infrastructure technologies. It operates through the following business segments: Cloud and License, Hardware, and Services. The Cloud and License segment markets, sells, and delivers enterprise applications and infrastructure technologies through cloud and on-premise deployment models including cloud services and license support offerings. The Hardware segment provides infrastructure technologies including Oracle Engineered Systems, servers, storage, industry-specific hardware, operating systems, virtualization, management, and other hardware-related software. The Services segment offers consulting, advanced support, and education services. The company was founded by Lawrence Joseph Ellison, Robert Nimrod Miner, and Edward A. Oates on June 16, 1977 and is headquartered in Austin, TX."
+    },{
+      "ticker": "PG",
+      "logo": "https://s3-symbol-logo.tradingview.com/procter-and-gamble--big.svg",
+      "description": "The Procter & Gamble Company is focused on providing branded consumer packaged goods to the consumers across the world. The Company operates through five segments: Beauty; Grooming; Health Care; Fabric & Home Care, and Baby, Feminine & Family Care. The Company sells its products in approximately 180 countries and territories primarily through mass merchandisers, grocery stores, membership club stores, drug stores, department stores, distributors, baby stores, specialty beauty stores, e-commerce, high-frequency stores and pharmacies. It offers products under the brands, such as Olay, Old Spice, Safeguard, Head & Shoulders, Pantene, Rejoice, Mach3, Prestobarba, Venus, Cascade, Dawn, Febreze, Mr. Clean, Bounty and Charmin."
+    },{
+      "ticker": "PM",
+      "logo": "https://s3-symbol-logo.tradingview.com/philip-morris--big.svg",
+      "description": "Philip Morris International, Inc. is a holding company, which engages in the business of delivering a smoke-free future and evolving a portfolio for the long term to include products outside of the tobacco and nicotine sector. It operates through the following geographical segments: Europe Region (Europe), South and Southeast Asia, Commonwealth of Independent States, Middle East, and Africa Region (SSEA, CIS, and MEA), East Asia, Australia, and PMI Duty Free Region (EA, AU, and PMI DF), and Americas Region (Americas). The Europe segment includes all the European Union countries, Switzerland, the United Kingdom, Ukraine, Moldova, and Southeast Europe. The SSEA, CIS, and MEA segment focuses on South and Southeast Asia, the African continent, the Middle East, Turkey, Israel, Central Asia, Caucasus, and Russia. The EA, AU, and PMI DF segment is involved in the consolidation of international duty-free business with East Asia and Australia. The Americas segment is comprised of the United States, Canada, and Latin America. The company was founded by Philip Morris in 1847 and is headquartered in Stamford, CT."
+    },{
+      "ticker": "QCOM",
+      "logo": "https://s3-symbol-logo.tradingview.com/qualcomm--big.svg",
+      "description": "QUALCOMM, Inc. engages in developing and commercializing foundational technologies and products used in mobile devices and other wireless products. It operates through the following segments: Qualcomm CDMA Technologies (QCT), Qualcomm Technology Licensing (QTL), and Qualcomm Strategic Initiatives (QSI). The QCT segment develops and supplies integrated circuits and system software based on technologies for use in voice and data communications, networking, application processing, multimedia, and global positioning system products. The QTL segment grants licenses and provides rights to use portions of the firm's intellectual property portfolio. The QSI segment focuses on opening new or expanding opportunities for its technologies and supporting the design and introduction of new products and services for voice and data communications. The company was founded by Franklin P. Antonio, Adelia A. Coffman, Andrew Cohen, Klein Gilhousen, Irwin Mark Jacobs, Andrew J. Viterbi, and Harvey P. White in July 1985 and is headquartered in San Diego, CA."
+    },{
+      "ticker": "RTX",
+      "logo": "https://s3-symbol-logo.tradingview.com/raytheon--big.svg",
+      "description": "RTX Corp. is an aerospace and defense company, which engages in the provision of aerospace and defense systems and services for commercial, military, and government customers. It operates through the following segments: Collins Aerospace Systems (Collins), Pratt and Whitney, Raytheon Intelligence and Space (RIS), and Raytheon Missiles and Defense (RMD). The Collins segment manufactures and sells aero structures, avionics, interiors, mechanical systems, mission systems, and power controls. The Pratt and Whitney segment includes the design and manufacture of aircraft engines and auxiliary power systems for commercial, military, and business aircraft. The RIS segment is involved in the development of sensors, training, and cyber and software solutions. The RMD segment offers end-to-end solutions to detect, track, and engage threats. The company was founded in 1922 and is headquartered in Arlington, VA."
+    },{
+      "ticker": "SBUX",
+      "logo": "https://s3-symbol-logo.tradingview.com/starbucks--big.svg",
+      "description": "Starbucks Corp engages in the production, marketing, and retailing of specialty coffee. It operates through the following segments: North America; International; and Channel Development. The North America and International segments sells coffee and other beverages, complementary food, packaged coffees, single-serve coffee products, and a focused selection of merchandise through company-oriented stores, and licensed stores. The Channel Development segment include sales of packaged coffee, tea, and ready-to-drink beverages to customers outside of its company-operated and licensed stores. The firm's brands include Seattle’s Best Coffee, Evolution Fresh, Ethos, Starbucks Reserve and Princi. The company was founded by Jerry Baldwin and Howard D. Schultz on November 4, 1985 and is headquartered in Seattle, WA."
+    },{
+      "ticker": "SCHW",
+      "logo": "https://s3-symbol-logo.tradingview.com/schwab--big.svg",
+      "description": "The Charles Schwab Corp. is a savings and loan holding company, which engages in the provision of wealth management, securities brokerage, banking, asset management, custody, and financial advisory services. It operates through the Investor Services and Advisor Services segments. The Investor Services segment includes retail brokerage and banking services to individual investors, and retirement plan services, as well as other corporate brokerage services, to businesses and their employees. The Advisor Services segment provides custodial, trading, retirement business, and support services, as well as retirement business services to independent registered investment advisors, independent retirement advisors, and record keepers. The company was founded by Charles R. Schwab in 1986 and is headquartered in Westlake, TX."
+    },{
+      "ticker": "SO",
+      "logo": "https://s3-symbol-logo.tradingview.com/southern--big.svg",
+      "description": "The Southern Co is a holding company, which engages in the generation and sale of electricity. It operates through the following segments: Traditional Electric Operating Companies, Southern Power, and Southern Company Gas. The Traditional Electric Operating Companies segment refers to vertically integrated utilities that own generation, transmission and distribution facilities, and supplies electric services in the states of Alabama, Georgia, Florida, and Mississippi. The Southern Power segment constructs, acquires, owns, and manages generation assets such as renewable energy projects and sells electricity in the wholesale market. The Southern Company Gas segment distributes natural gas through natural gas distribution facilities in the states of Illinois, Georgia, Virginia, New Jersey, Florida, Tennessee, and Maryland. The company was founded on November 9, 1945, and is headquartered in Atlanta, GA."
+    },{
+      "ticker": "SPG",
+      "logo": "https://s3-symbol-logo.tradingview.com/simon-property--big.svg",
+      "description": "Simon Property Group, Inc. is a self-administered and self-managed real estate investment trust, which engages in the ownership, development, and management of shopping, dining, entertainment, and mixed-used destinations, which consist primarily of malls, Premium Outlets, and the Mills. The company was founded by Fred Simon, Herbert Simon and Melvin Simon in 1993 and is headquartered in Indianapolis, IN."
+    },{
+      "ticker": "TGT",
+      "logo": "https://s3-symbol-logo.tradingview.com/target--big.svg",
+      "description": "Target Corp. engages in the operation and ownership of general merchandise stores. It offers food assortments including perishables, dry grocery, dairy, and frozen items. The company was founded by George Draper Dayton in 1902 and is headquartered in Minneapolis, MN."
+    },{
+      "ticker": "TMO",
+      "logo": "https://s3-symbol-logo.tradingview.com/thermo-fisher-scientific--big.svg",
+      "description": "Thermo Fisher Scientific, Inc. engages in the provision of analytical instruments, equipment, reagents and consumables, software, and services for research, analysis, discovery, and diagnostics. It operates through the following segments: Life Sciences Solutions, Analytical Instruments, Specialty Diagnostics, and Laboratory Products and Services. The Life Sciences Solutions segment is composed of a portfolio of reagents, instruments, and consumables used in biological and medical research, discovery and production of new drugs and vaccines, as well as diagnosis of infection and disease. The Analytical Instruments segment offers instruments, consumables, software, and services that are used for a range of applications in the laboratory, on the production line, and in the field. The Specialty Diagnostics segment provides diagnostic test kits, reagents, culture media, instruments, and associated products used to increase the speed and accuracy of diagnoses. The Laboratory Products and Services segment is involved in providing everything needed for the laboratory, including a combination of self-manufactured and sourced products for customers in research, academic, government, industrial, and healthcare settings. The company was founded on October 11, 1960 and is headquartered in Waltham, MA."
+    },{
+      "ticker": "TMUS",
+      "logo": "https://s3-symbol-logo.tradingview.com/t-mobile--big.svg",
+      "description": "T-Mobile US, Inc. engages in the provision of wireless communications services under the T-Mobile and MetroPCS brands. It offers postpaid and prepaid wireless voice, messaging and data services, and wholesale wireless services. The company was founded in 1994 and is headquartered in Bellevue, WA."
+    },{
+      "ticker": "TXN",
+      "logo": "https://s3-symbol-logo.tradingview.com/texas-instruments--big.svg",
+      "description": "Texas Instruments Incorporated engages in the design and manufacture of semiconductors. It operates through the following segments: Analog, Embedded Processing, and Other. Analog semiconductors change real-world signals, such as sound, temperature, pressure or images, by conditioning them, amplifying them and often converting them to a stream of digital data that can be processed by other semiconductors, such as embedded processors. The Embedded Processing segment involves handling specific tasks and can be optimized for various combinations of performance, power, and cost, depending on the application. The company was founded in 1930 and is headquartered in Dallas, TX."
+    },{
+      "ticker": "UNH",
+      "logo": "https://s3-symbol-logo.tradingview.com/unitedhealth--big.svg",
+      "description": "UnitedHealth Group, Inc. engages in the provision of health care coverage, software, and data consultancy services. It operates through the following segments: UnitedHealthcare, OptumHealth, OptumInsight, and OptumRx. The UnitedHealthcare segment utilizes Optum's capabilities to help coordinate patient care, improve affordability of medical care, analyze cost trends, manage pharmacy benefits, work with care providers more effectively, and create a simpler consumer experience. The OptumHealth segment provides health and wellness care, serving the broad health care marketplace including payers, care providers, employers, government, life sciences companies, and consumers. The OptumInsight segment focuses on data and analytics, technology, and information to help major participants in the healthcare industry. The OptumRx segment offers pharmacy care services. The company was founded by Richard T. Burke in January 1977 and is headquartered in Minnetonka, MN."
+    },{
+      "ticker": "UNP",
+      "logo": "https://s3-symbol-logo.tradingview.com/union-pacific--big.svg",
+      "description": "Union Pacific Corp. engages in the provision of railroad and freight transportation services. The company was founded in 1969 and is headquartered in Omaha, NE."
+    },{
+      "ticker": "UPS",
+      "logo": "https://s3-symbol-logo.tradingview.com/united-parcel--big.svg",
+      "description": "United Parcel Service, Inc. (UPS) is a package delivery company. The Company is a provider of global supply chain management solutions. The Company operates through three segments: U.S. Domestic Package operations, International Package operations, and Supply Chain & Freight operations. As of December 31, 2016, the Company delivered packages in over 220 countries and territories. The Company offers a spectrum of the United States domestic guaranteed ground and air package transportation services. The International Package segment includes the small package operations in Europe, Asia-Pacific, Canada and Latin America, the Indian sub-continent, the Middle East and Africa. The Supply Chain & Freight segment includes its forwarding and logistics services, truckload freight brokerage, UPS Freight and its financial offerings through UPS Capital. The Company serves the global market for logistics services, which include transportation, distribution, contract logistics and ground freight."
+    },{
+      "ticker": "USB",
+      "logo": "https://s3-symbol-logo.tradingview.com/us-bancorp--big.svg",
+      "description": "U.S. Bancorp operates as a bank holding company, which offers financial services including lending and depository services, cash management, foreign exchange and trust and investment management. The firm also offers mortgage, refinance, auto, boat and RV loans, credit lines, credit card services, merchant, bank, checking and savings accounts, debit cards, online and mobile banking, ATM processing, mortgage banking, insurance, brokerage and leasing services. The company was founded on April 2, 1929, and is headquartered in Minneapolis, MN."
+    },{
+      "ticker": "VZ",
+      "logo": "https://s3-symbol-logo.tradingview.com/verizon--big.svg",
+      "description": "Verizon Communications Inc. is a holding company. The Company, through its subsidiaries, provides communications, information and entertainment products and services to consumers, businesses and governmental agencies. Its segments include Wireless and Wireline. The Wireless segment offers communications products and services, including wireless voice and data services and equipment sales, to consumer, business and government customers across the United States. The Wireline segment offers voice, data and video communications products and services, such as broadband video, data center and cloud services, security and managed network services, and local and long distance voice services. The Company has combined Yahoo! Inc.’s operating assets with its existing AOL Inc. business to create a new subsidiary, Oath Inc., owns a diverse house of more than 50 media and technology brands. The Oath portfolio includes HuffPost, Yahoo Sports, AOL.com, MAKERS, Tumblr, Yahoo Finance and Yahoo Mail."
+    },{
+      "ticker": "WMT",
+      "logo": "https://s3-symbol-logo.tradingview.com/walmart--big.svg",
+      "description": "Walmart, Inc. engages in retail and wholesale business. The company offers an assortment of merchandise and services at everyday low prices. It operates through the following business segments: Walmart U.S., Walmart International, and Sam's Club. The Walmart U.S. segment operates as a merchandiser of consumer products, operating under the Walmart, Wal-Mart, and Walmart Neighborhood Market brands, as well as walmart.com and other eCommerce brands. The Walmart International segment manages supercenters, supermarkets, hypermarkets, warehouse clubs, and cash and carry outside of the United States. The Sam's Club segment consists of membership-only warehouse clubs and samsclubs.com. The company was founded by Samuel Moore Walton and James Lawrence Walton in 1945 and is headquartered in Bentonville, AR."
+    },{
+      "ticker": "COIN",
+      "logo": "https://s3-symbol-logo.tradingview.com/coinbase--big.svg",
+      "description": "Coinbase Global, Inc. operates as a secure hosted bitcoin wallet to purchase and use bitcoin. It provides merchant tools that enable companies to accept payments in bitcoin by incorporating a single button. The company was founded by Brian Armstrong in 2012 and is headquartered in San Francisco, CA."
+    },{
+      "ticker": "CSX",
+      "logo": "https://s3-symbol-logo.tradingview.com/csx--big.svg",
+      "description": "CSX Corp. engages in the provision of rail-based freight transportation services. Its services include rail service, the transport of intermodal containers and trailers, rail-to-truck transfers and bulk commodity operations. The company was founded in 1827 and is headquartered in Jacksonville, FL."
+    },{
+      "ticker": "CTAS",
+      "logo": "https://s3-symbol-logo.tradingview.com/cintas--big.svg",
+      "description": "Cintas Corp. engages in the provision of corporate identity uniforms through rental and sales programs. It operates through the following segments: Uniform Rental and Facility Services, First Aid and Safety Services, and All Other. The Uniform Rental and Facility Services segment consists of the rental and servicing of uniforms and other garments including flame resistant clothing, mats, mops and shop towels, and other ancillary items. The First Aid and Safety Services segment includes first aid and safety products and services. The All Other segment contains fire protection services and its direct sale business. The company was founded by Richard T. Farmer in 1968 and is headquartered in Cincinnati, OH."
+    },{
+      "ticker": "DAL",
+      "logo": "https://s3-symbol-logo.tradingview.com/delta-air-lines--big.svg",
+      "description": "Delta Air Lines, Inc. engages in the provision of scheduled air transportation for passengers and cargo. It operates through the Airline and Refinery segments. The Airline segment provides scheduled air transportation for passengers and cargo. The Refinery segment provides jet fuel to the airline segment. The company was founded by Collett Everman Woolman in 1928 and is headquartered in Atlanta, GA."
+    },{
+      "ticker": "DASH",
+      "logo": "https://s3-symbol-logo.tradingview.com/doordash--big.svg",
+      "description": "DoorDash, Inc. engages in the design, development, and operation of a food delivery and logistics platform. It serves consumers in the United States, Canada, and Australia. The company was founded by Andy Fang, Tony Xu, Stanley Tang, and Evan Moore on January 12, 2013, and is headquartered in San Francisco, CA."
+    },{
+      "ticker": "DDD",
+      "logo": "https://s3-symbol-logo.tradingview.com/3-d-systems--big.svg",
+      "description": "3D Systems Corp. is a holding company, which engages in the provision of comprehensive three-dimensional printing solutions. It offers a comprehensive range of 3D printers, materials, software, haptic design tools, 3D scanners, and virtual surgical simulators. The company was founded by Charles W. Hull in 1986 and is headquartered in Rock Hill, SC."
+    },{
+      "ticker": "DDOG",
+      "logo": "https://s3-symbol-logo.tradingview.com/datadog--big.svghttps://s3-symbol-logo.tradingview.com/datadog--big.svg",
+      "description": "Datadog, Inc. engages in the development of a monitoring and analytics platform for developers, information technology operations teams and business users. Its platform integrates and automates infrastructure monitoring, application performance monitoring and log management to provide real-time observability of its customers' entire technology stack. The company was founded by Olivier Pomel and Alexis Lê-Quôc on June 4, 2010, and is headquartered in New York, NY."
+    },{
+      "ticker": "DELL",
+      "logo": "https://s3-symbol-logo.tradingview.com/dell--big.svg",
+      "description": "Dell Technologies, Inc. is a holding company, which engages in the provision of information technology hardware, software, and service solutions through its subsidiaries. It operates through the following segments: Infrastructure Solutions Group (ISG), Client Solutions Group (CSG), and VMware. The ISG segment includes servers, networking, and storage, as well as services and third-party software and peripherals that are closely tied to the sale of ISG hardware. The CSG segment consists of sales to commercial and consumer customers of desktops, thin client products, and notebooks. The VMware segment provides compute, cloud management, networking and security, storage and availability, and other end-user computing offerings. The company was founded by Michael Saul Dell in 1984 and is headquartered in Round Rock, TX."
+    },{
+      "ticker": "DLTR",
+      "logo": "https://s3-symbol-logo.tradingview.com/dollar-tree--big.svg",
+      "description": "Dollar Tree, Inc. owns and operates discount variety stores offering merchandise at fixed prices. It operates through the Dollar Tree and Family Dollar segments. The Dollar Tree segment includes operations under Dollar Tree and Dollar Tree Canada brands, with its distribution centers in the United States and Canada. The Family Dollar segment consists of a chain of general merchandise retail discount stores providing consumers with a selection of competitively priced merchandise in convenient neighborhood stores. The company was founded by J. Douglas Perry and Macon F. Brock, Jr. in 1953 and is headquartered in Chesapeake, VA.Dollar Tree, Inc. owns and operates discount variety stores offering merchandise at fixed prices. It operates through the Dollar Tree and Family Dollar segments. The Dollar Tree segment includes operations under Dollar Tree and Dollar Tree Canada brands, with its distribution centers in the United States and Canada. The Family Dollar segment consists of a chain of general merchandise retail discount stores providing consumers with a selection of competitively priced merchandise in convenient neighborhood stores. The company was founded by J. Douglas Perry and Macon F. Brock, Jr. in 1953 and is headquartered in Chesapeake, VA."
+    },{
+      "ticker": "DVN",
+      "logo": "https://s3-symbol-logo.tradingview.com/devon-energy--big.svg",
+      "description": "Devon Energy Corp. engages in the exploration, development, and production of oil and natural gas properties. It develops and operates Delaware Basin, Eagle Ford, Heavy Oil, Barnett Shale, STACK, and Rockies Oil. The company was founded by J. Larry Nichols and John W. Nichols in 1971 and is headquartered in Oklahoma City, OK."
+    },{
+      "ticker": "DXCM",
+      "logo": "https://s3-symbol-logo.tradingview.com/dexcom--big.svg",
+      "description": "DexCom, Inc. is a medical device company, which engages in the design, development, and commercialization of glucose monitoring systems for ambulatory use by people with diabetes. Its products include Dexcom G6, Dexcom G7, Dexcom Stelo, Dexcom Share, Dexcom Real-Time API, and Dexcom ONE. The company was founded by John F. Burd on May 13, 1999 and is headquartered in San Diego, CA."
+    },{
+      "ticker": "EA",
+      "logo": "https://s3-symbol-logo.tradingview.com/electronic-arts--big.svg",
+      "description": "Electronic Arts, Inc. develops, markets, publishes, and distributes games, content, and services for game consoles, PCs, mobile phones, and tablets worldwide. The company develops and publishes games and services across various genres, such as sports, first-person shooter, action, role-playing, and simulation primarily under the Battlefield, The Sims, Apex Legends, Anthem, Need for Speed, and Plants v. Zombies brands; and license games, including FIFA, Madden NFL, and Star Wars brands. The firm also provides advertising services; licenses its games to third parties to distribute and host its games. It markets and sells its games and services through digital distribution channels, as well as through retail channels, such as mass market retailers, electronics specialty stores, and game software specialty stores. The company was founded by William M. Hawkins III and William Gordon in 1982 and is headquartered in Redwood City, CA."
+    },{
+      "ticker": "EC",
+      "logo": "https://s3-symbol-logo.tradingview.com/ecopetrol--big.svg",
+      "description": "Ecopetrol SA engages in the exploration, development, and production of crude oil and natural gas. It operates through the following segments: Exploration and Production, Transportation and Logistics, and Refining and Petrochemicals. The Exploration and Production segment deals with oil and gas exploration and production activities. The Transportation and Logistics segment comprises of pipelines and other transportation activities. The Refining and Petrochemicals segment involves in refining activities and its products include motor fuels, fuel oils, and petrochemicals. The company was founded in 1948 and is headquartered in Bogota, Colombia."
+    },{
+      "ticker": "ECL",
+      "logo": "https://s3-symbol-logo.tradingview.com/ecolab--big.svg",
+      "description": "Ecolab, Inc. engages in providing products and services in the field of water, hygiene, and energy. It operates through the following segments: Global Industrial, Global Institutional and Specialty, Global Energy and Life Science, and Other. The Global Industrial segment relates to water, food and beverage, paper, and downstream operating segments. The Global Institutional and Specialty segment refers to the institutional, specialty, and healthcare operating segments. The Global Healthcare and Life Sciences segment includes the healthcare and life sciences operations. The Other segment is involved in providing services to detect, eliminate and prevent pests. The company was founded by Merritt J. Osborn in 1923 and is headquartered in St. Paul, MN."
+    },{
+      "ticker": "EHTH",
+      "logo": "https://s3-symbol-logo.tradingview.com/ehealth--big.svg",
+      "description": "eHealth, Inc. engages in the provision of Internet-based health insurance agency services for individuals, families, and small businesses. It operates through the Medicare, Employer and Individual segments. The Medicare segment consists primarily of commissions earned from sale of Medicare-related health insurance plans. The Employer and Individual segment includes commissions earned from the sale of individual and family and small business health insurance plans and ancillary products sold to non-Medicare-eligible customers. The company was founded by Vipool Mohanlal Patel in November 1997 and is headquartered in Austin, TX."
+    },{
+      "ticker": "EIX",
+      "logo": "https://s3-symbol-logo.tradingview.com/edison-international--big.svg",
+      "description": "Edison International is a renewable energy company, which through its subsidiaries, generates and distributes electric power, and invests in energy services and technologies. The company was founded on July 4, 1886, and is headquartered in Rosemead, CA."
+    },{
+      "ticker": "ENIC",
+      "logo": "https://s3-symbol-logo.tradingview.com/enel--big.svg",
+      "description": "Enel Chile SA engages in the development, operation, generation, and distribution of electricity. It operates through following segments: Generation, Transmission, and Distribution. The Generation segment supplies electricity to end customers using lines and substations that belong to transmission and distribution companies. The Transmission segment comprises electricity lines and substations with a voltage or tension higher than 23kV that are connected from generators production points to the centers of consumption or distribution. The Distribution segment provides electricity to end customers using electricity infrastructure lower than 23 kV. The firm transmits and distributes electricity to residential, commercial, industrial, government, and toll customers. The company was founded on April 1, 2015 and is headquartered in Santiago, Chile."
+    },{
+      "ticker": "ERIC",
+      "logo": "https://s3-symbol-logo.tradingview.com/ericsson--big.svg",
+      "description": "Telefonaktiebolaget LM Ericsson engages in the provision of telecommunications equipment and related services to mobile and fixed network operators. It operates through the following segments: Networks, Cloud Software, Services, Enterprise, and Other. The Networks segment supports all radio-access technologies and offers hardware, software and related services for both radio access and transport. The Cloud Software segment offers solutions for core networks, business and operational support systems, network design and optimization, and managed network services. The Other segment refers to the media business and other non-allocated business. Segment-level information has also been presented to Other. The company was founded by Lars Magnus Ericsson in 1876 and is headquartered in Kista, Sweden."
+    },{
+      "ticker": "GDDY",
+      "logo": "https://s3-symbol-logo.tradingview.com/godaddy--big.svg",
+      "description": "GoDaddy, Inc. engages in the provision of simple and easy-to-use products on a single technology platform wrapped with personalized guidance. It operates under the Applications and Commerce (A and C) and Core Platform (Core) segments. The A and C segment includes selling products containing proprietary software, commerce products, third-party email, productivity solutions, and certain products included in bundled offerings of proprietary software products. The Core segment includes domain registrations and renewals, aftermarket domain sales, website hosting products, website security products not included in bundled offerings of proprietary software, and products that do not contain a software component. The company was founded by Robert R. Parsons in 1997 and is headquartered in Tempe, AZ."
+    },{
+      "ticker": "GES",
+      "logo": "https://s3-symbol-logo.tradingview.com/guess--big.svg",
+      "description": "Guess?, Inc. engages in designing, marketing, distributing and licensing contemporary apparel and accessories for men, women and children that reflect the American lifestyle and European fashion sensibilities. It operates through the following segments: Americas Retail, Americas Wholesale, Europe, Asia, and Licensing. The Americas Retail segment includes the company's retail and e-Commerce operations in North and Central America and its retail operations in South America. The Americas Wholesale segment consists of the company's wholesale operations in the Americas. The Europe segment consists of the company's retail, e-commerce and wholesale operations in Europe and the Middle East. The Asia segment refers to the company's retail, e-commerce and wholesale operations in Asia and the Pacific. The Licensing segment includes the worldwide licensing operations.. The company was founded by Paul Marciano and Maurice Marciano in 1981 and is headquartered in Los Angeles, CA."
+    },{
+      "ticker": "GFS",
+      "logo": "https://s3-symbol-logo.tradingview.com/globalfoundries--big.svg",
+      "description": "GLOBALFOUNDRIES, Inc. provides foundry services and manufactures semiconductors. It offers global shuttle, mask, post-fab and turnkey services. The company was founded on October 7, 2008 and is headquartered in Malta, NY."
+    },{
+      "ticker": "GILD",
+      "logo": "https://s3-symbol-logo.tradingview.com/gilead--big.svg",
+      "description": "Gilead Sciences, Inc. is a biopharmaceutical company, which engages in the research, development, and commercialization of medicines in areas of unmet medical need. The firm's primary areas of focus include human immunodeficiency virus, acquired immunodeficiency syndrome, liver diseases, hematology, oncology, and inflammation and respiratory diseases. It offers antiviral products under Harvoni, Genvoya, Epclusa, Truvada, Atripla, Descovy, Stribild, Viread, Odefsey, Complera/Eviplera, Sovaldi, and Vosevi brands. The company was founded by Michael L. Riordan on June 22, 1987 and is headquartered in Foster City, CA."
+    },{
+      "ticker": "GOCO",
+      "logo": "https://s3-symbol-logo.tradingview.com/gohealth--big.svg",
+      "description": "GoHealth, Inc. is a digital health company, which engages in the provision of insurance services. The firm’s proprietary technology platform leverages machine-learning algorithms, powered by insurance purchasing behavior, to reimagine the process of matching a health plan to a consumer’s specific needs. The company was founded by Clint P. Jones and Brandon M. Cruz in 2001 and is headquartered in Chicago, IL."
+    },{
+      "ticker": "GT",
+      "logo": "https://s3-symbol-logo.tradingview.com/goodyear-tire-and-rubber--big.svg",
+      "description": "Goodyear Tire & Rubber Co. engages in the development, manufacture, distribution, and sale of tires. It operates through the following geographical segments: Americas, Europe, Middle East, and Africa, and Asia Pacific. The Americas segment is involved in the development, manufacture, distribution, and sale of tires and related products and services in North, Central, and South America. The Europe, Middle East, and Africa segment focuses on the development, manufacture, distribution, and sale of tires for automobiles, trucks, buses, aircraft, motorcycles, earthmoving, mining, and industrial equipment throughout Europe, the Middle East, and Africa. The Asia Pacific segment refers to the development, manufacture, distribution, and sales of tires for automobiles, trucks, buses, aircraft, farm, earthmoving, mining, and industrial equipment throughout the Asia Pacific region. The company was founded by Frank A. Seiberling on August 29, 1898 and is headquartered in Akron, OH."
+    },{
+      "ticker": "H",
+      "logo": "https://s3-symbol-logo.tradingview.com/hyatt-hotels--big.svg",
+      "description": "Hyatt Hotels Corp. engages in the development and management of resort and hotel chains. It operates through the following segments: Owned and Leased Hotels, Americas Management and Franchising, ASPAC Management and Franchising, EAME/SW Asia Management and Franchising, and Apple Leisure Group. The Owned and Leased Hotels segment offers hospitality services and hotels. The Americas Management and Franchising segment consists of properties located in the United States, Latin America, Canada, and the Caribbean. The ASPAC Management and Franchising segment consists of the management and franchising of properties located in Southeast Asia, Greater China, Australia, South Korea, Japan, and Micronesia. The EAME/SW Asia Management segment consists of its management and franchising of properties located primarily in Europe, Africa, the Middle East, India, Central Asia, and Nepal. The Apple Leisure Group segment consists of management and marketing of primarily all-inclusive resorts within the AMR Collection in Latin America The company was founded by Thomas Jay Pritzker in 1957 and is headquartered in Chicago, IL."
+    },{
+      "ticker": "HLT",
+      "logo": "https://s3-symbol-logo.tradingview.com/hilton-worldwide--big.svg",
+      "description": "Hilton Worldwide Holdings, Inc. engages in the provision of hospitality businesses. It operates through the Management and Franchise, and Ownership segments. The Management and Franchise segment operates hotels of third-party owners. The Ownership segment includes owned, leased, and joint venture hotels. The company was founded by Conrad N. Hilton in 1925 and is headquartered in McLean, VA."
+    },{
+      "ticker": "HMC",
+      "logo": "https://s3-symbol-logo.tradingview.com/honda--big.svg",
+      "description": "Honda Motor Co., Ltd. engages in the manufacture and sale of automobiles, motorcycles, and power products. It operates through the following segments: Automobile, Motorcycle, Financial Services, and Power Product and Other Businesses. The Automobile segment manufactures and sells automobiles and related accessories. The Motorcycle segment handles all-terrain vehicles, motorcycle business, and related parts. The Financial Services segment provides financial and insurance services. The Power Product and Other Businesses segment offers power products and relevant parts. The company was founded by Soichiro Honda on September 24, 1948 and is headquartered in Tokyo, Japan."
+    },{
+      "ticker": "HOG",
+      "logo": "https://s3-symbol-logo.tradingview.com/harley-davidson--big.svg",
+      "description": "Harley-Davidson, Inc. is engaged in the manufacture and sale of custom, cruiser, and touring motorcycles. It operates through the following segments: Motorcycles & Related Products and Financial Services. The Motorcycles & Related Products segment manufactures, designs, and sells at wholesale on-road Harley-Davidson motorcycles as well as motorcycle parts, accessories, general merchandise, and related services. The Financial Services segment consists of financing and servicing wholesale inventory receivables and retail consumer loans, primarily for the purchase of Harley-Davidson motorcycles. The company was founded by William Sylvester Harley, Arthur Davidson, Walter C. Davidson, Sr. and William A. Davidson in 1903 and is headquartered in Milwaukee, WI."
+    },{
+      "ticker": "HON",
+      "logo": "https://s3-symbol-logo.tradingview.com/honeywell--big.svg",
+      "description": "Honeywell International, Inc. is a software industrial company, which offers industry specific solutions to aerospace and automotive products and services. It operates through the following segments: Aerospace, Honeywell Building Technologies, Performance Materials and Technologies, Safety and Productivity Solutions, and Corporate and All Other. The company was founded by Albert M. Butz in 1906 and is headquartered in Charlotte, NC."
+    },{
+      "ticker": "HPQ",
+      "logo": "https://s3-symbol-logo.tradingview.com/hp--big.svg",
+      "description": "HP Inc. engages in the provision of personal computing and other access devices, imaging and printing products, and related technologies, solutions, and services. It operates through the following business segments: Personal Systems, Printing, and Corporate Investments. The Personal Systems segment offers commercial and consumer desktop and notebook personal computers, workstations, thin clients, commercial tablets and mobility devices, retail point-of-sale systems, displays and other related accessories, software, support, and services for the commercial and consumer markets. The Printing segment provides consumer and commercial printer hardware, supplies, solutions and services, and scanning devices. The Corporate Investments segment includes HP Labs and certain business incubation projects. The company was founded by William R. Hewlett and David Packard in 1939 and is headquartered in Palo Alto, CA."
+    },{
+      "ticker": "IBM",
+      "logo": "https://s3-symbol-logo.tradingview.com/international-bus-mach--big.svg",
+      "description": "International Business Machines Corporation (IBM) is a technology company. The Company operates through five segments: Cognitive Solutions, Global Business Services (GBS), Technology Services & Cloud Platforms, Systems and Global Financing. The Cognitive Solutions segment delivers a spectrum of capabilities, from descriptive, predictive and prescriptive analytics to cognitive systems. Cognitive Solutions includes Watson, a cognitive computing platform that has the ability to interact in natural language, process big data, and learn from interactions with people and computers. The GBS segment provides clients with consulting, application management services and global process services. The Technology Services & Cloud Platforms segment provides information technology infrastructure services. The Systems segment provides clients with infrastructure technologies. The Global Financing segment includes client financing, commercial financing, and remanufacturing and remarketing."
+    },{
+      "ticker": "IDXX",
+      "logo": "https://s3-symbol-logo.tradingview.com/idexx-laboratories--big.svg",
+      "description": "IDEXX Laboratories, Inc. engages in the development, manufacture, and distribution of products and services for the animal veterinary, livestock and poultry, dairy, and water testing markets. It operates through the following segments: Companion Animal Group (CAG), Water Quality Products (Water), Livestock, Poultry, and Dairy (LPD), and Other. The CAG segment provides diagnostic and information management-based products and services for the companion animal veterinary industry, including in-clinic diagnostic solutions, outside reference laboratory services, and veterinary software and services. The Water segment offers innovative testing solutions for easy, rapid, and accurate detection and quantification of various microbiological parameters in water. The LPD segment develops diagnostic tests, services, and related instrumentation that are used to manage the health status of livestock and poultry, to improve producer efficiency, and to ensure the quality and safety of milk and food. The Other segment is composed of products for the human point-of-care medical diagnostics market with its out-licensing arrangements. The company was founded by David Evans Shaw on December 19, 1983, and is headquartered in Westbrook, ME."
+    },{
+      "ticker": "ILMN",
+      "logo": "https://s3-symbol-logo.tradingview.com/illumina--big.svg",
+      "description": "Illumina, Inc. engages in the development, manufacturing, and marketing of life science tools and integrated systems for large-scale analysis of genetic variation and function. It operates through the Core Illumina segment, which serves customers in the research, clinical and applied markets fields, and enables the adoption of a variety of genomic solutions. The firm's products include instruments, kits and reagents, selection tools, and software and analysis. Its services include sequencing and microarray services, proactive instrument monitoring, and instrument services, training, and consulting. The company was founded by David R. Walt, John R. Stuelpnagel, Anthony W. Czarnik, Lawrence A. Bock, and Mark S. Chee in April 1998 and is headquartered in San Diego, CA."
+    },{
+      "ticker": "ISRG",
+      "logo": "https://s3-symbol-logo.tradingview.com/intuitive-surgical--big.svg",
+      "description": "Intuitive Surgical, Inc. engages in the provision of robotic-assisted surgical solutions and invasive care through a comprehensive ecosystem of products and services. Its products include Da Vinci Surgical and Ion Endoluminal systems. The company was founded by Frederic H. Moll, John Gordon Freund, and Robert G. Younge in November 1995 and is headquartered in Sunnyvale, CA."
+    },{
+      "ticker": "JBLU",
+      "logo": "https://s3-symbol-logo.tradingview.com/jetblue--big.svg",
+      "description": "JetBlue Airways Corp. engages in the provision of air transportation services. Its brands include jetBlue, jetBlue Vacations, Paisly, and TrueBlue. It operates through the following geographic segments: Domestic and Canada, Caribbean and Latin America, and Atlantic. The company was founded by David Gary Neeleman in August 1998 and is headquartered in Long Island City, NY."
+    },{
+      "ticker": "JCI",
+      "logo": "https://s3-symbol-logo.tradingview.com/johnson-controls--big.svg",
+      "description": "Johnson Controls International Plc engages in the provision of building products, energy solutions, integrated infrastructure and next generation transportation systems. Its products and solutions include fire detection and suppression, security, HVAC equipment, building automation and controls, digital, industrial refrigeration, residential and smart home, retail, distributed energy storage, and batteries. The company was established in 1885 and is headquartered in Cork, Ireland."
+    },{
+      "ticker": "KDP",
+      "logo": "https://s3-symbol-logo.tradingview.com/keurig-dr-pepper--big.svg",
+      "description": "Keurig Dr Pepper, Inc. engages in the manufacture, marketing, distribution, and sales of non-alcoholic beverages. It operates through the following segments: U.S. Refreshment Beverages, U.S. Coffee, and International. The U.S. Refreshment Beverages segment manufactures and distributes beverage concentrates, syrups, and finished beverages including the brands Dr Pepper, Canada Dry, Mott’s, Snapple, A&W, 7UP, Sunkist soda, Squirt, Hawaiian Punch, Core Hydration, Bai, C4 Energy, Clamato, Evian, Yoo-Hoo, Big Red, and Vita Coco. The U.S. Coffee segment involves single serve brewers, specialty, hot and iced varieties, and ready-to-drink beverages. The International segment includes sales in Canada, Mexico, and other markets. The company was founded in 2018 and is headquartered in Burlington, MA."
+    },{
+      "ticker": "MAR",
+      "logo": "https://s3-symbol-logo.tradingview.com/marriott--big.svg",
+      "description": "Marriott International, Inc. engages in the operation and franchise of hotel, residential, and timeshare properties. Its brands include Marriott Bonvoy, The Ritz-Carlton, Edition, W Hotels Worldwide, The Luxury Collection, Stregis Hotels and Resorts, JW Marriott, Bvlgari Hotels and Resorts, Sherton, Marriott, Marriott Vacation Club, Delta Hotels Marriott, Westin Hotels and Resorts, Le Meridien, Renaissance Hotels, Autograph Collection Hotels, Tribute Portfolio, Design Hotels, Gaylord Hotels, Courtyard, Springhill Suites, Four Points by Sheraton, Fairfield, Protea Hotels, AC Hotels Marriott, aloft Hotels, Moxy Hotels, City Express, ResidenceINN, Towneplaces Suites, Marriott Executive Apartments, and element. It operates through the following geography segments: United States and Canada, Europe, Middle East, and Africa, Asia Pacific, and Greater China. The company was founded by John Willard Marriott and Alice Sheets Marriott in 1927 and is headquartered in Bethesda, MD."
+    },{
+      "ticker": "NIO",
+      "logo": "https://s3-symbol-logo.tradingview.com/nio--big.svg",
+      "description": "NIO, Inc. (China) is a holding company which engages in the design, manufacture, and sale of electric vehicles. Its products include the EP9 supercar and ES8 7-seater SUV. It provides users with home charging, power express valet services, and other power solutions including access to public charging, access to power mobile charging trucks, and battery swapping. It also offers other value-added services such as service package, battery payment arrangement, and vehicle financing and license plate registration. The company was founded by Li Bin and Qin Li Hong in November 2014 and is headquartered in Jiading, China."
+    },{
+      "ticker": "NVAX",
+      "logo": "https://s3-symbol-logo.tradingview.com/novavax--big.svg",
+      "description": "Novavax, Inc. Is a biotechnology company, which engages in the discovery, development, and commercialization of recombinant vaccines. The company was founded in 1987 and is headquartered in Gaithersburg, MD."
+    },{
+      "ticker": "OCSL",
+      "logo": "https://s3-symbol-logo.tradingview.com/oaktree-specialty-lending--big.svg",
+      "description": "Oaktree Specialty Lending Corp. operates as an alternative asset manager that provides financing solutions to private, small and mid-sized growing businesses. While fostering growth is our primary mission, a singular purpose drives all of our pursuits — partnering for success."
+    },{
+      "ticker": "RL",
+      "logo": "https://s3-symbol-logo.tradingview.com/ralph-lauren--big.svg",
+      "description": "Ralph Lauren Corp. engages in the design, marketing, and distribution of luxury lifestyle products, including apparel, footwear and accessories, home, fragrances, and hospitality categories. The firm offers products under the brands of Ralph Lauren, Ralph Lauren Luxury, Lauren Ralph Lauren, Polo Ralph Lauren, Lauren Ralph Lauren, Chaps and Hospitality. It operates through the following segments: North America, Europe, and Asia. The North America segment offers Ralph Lauren branded apparel, accessories, home furnishings, and related products made through the retail and wholesale businesses in the U.S. and Canada. The Europe segment includes Ralph Lauren branded products made through the retail and wholesale businesses in Europe and emerging markets. The Asia segment consists of Ralph Lauren branded products made through the retail and wholesale businesses in Asia, Australia, and New Zealand. The company was founded by Ralph Lauren in 1967 and is headquartered in New York, NY."
+    },{
+      "ticker": "ROP",
+      "logo": "https://s3-symbol-logo.tradingview.com/roper-technologies--big.svg",
+      "description": "Roper Technologies, Inc. is a diversified technology company, which engages in the provision of engineered products and solutions for global niche markets. It operates through the following segments: Application Software, Network Software, and Technology Enabled Products. The Application Software segment includes Aderant, CBORD/Horizon, CliniSys, Data Innovations, Deltek, Frontline Education, IntelliTrans, PowerPlan, Strata, and Vertafore. The Network Software segment is composed of ConstructConnect, DAT, Foundry, iPipeline, iTradeNetwork, Loadlink, MHA, SHP, and SoftWriters. The Technology Enabled Products segment refers to CIVCO Medical Solutions, FMI, Inovonics, IPA, Neptune, Northern Digital, rf IDEAS, and Verathon. The company was founded by George D. Roper in 1890 and is headquartered in Sarasota, FL."
+    },{
+      "ticker": "ROST",
+      "logo": "https://s3-symbol-logo.tradingview.com/ross-stores--big.svg",
+      "description": "Ross Stores, Inc. engages in the operation of off-price retail apparel and home accessories stores. Its products include branded and designer apparel, accessories, footwear, and home fashions through the Dress for Less and dd's DISCOUNTS brands. The company was founded by Stuart G. Moldaw in 1957 and is headquartered in Dublin, CA."
+    },{
+      "ticker": "RYAAY",
+      "logo": "https://s3-symbol-logo.tradingview.com/ryanair--big.svg",
+      "description": "Ryanair Holdings Plc engages in the provision of low-fare airline-related services. The firm also offers ancillary, core air passenger, non-flight scheduled, and internet-related services also involved in in-flight sale of beverages, food, and merchandise. It operates through the following segments: Ryanair DAC, Malta Air, and Other Airlines. Ryanair U.K. The company was founded on June 5, 1996 and is headquartered in Swords, Ireland."
+    },{
+      "ticker": "SHOP",
+      "logo": "https://s3-symbol-logo.tradingview.com/shopify--big.svg",
+      "description": "Shopify, Inc. engages in the cloud-based commerce platform designed for small and medium-sized businesses. Its software is used by merchants to run business across all sales channels, including web, tablet and mobile storefronts, social media storefronts, and brick-and-mortar, and pop-up shops. The firm's platform provides merchants with a single view of business and customers and enables them to manage products and inventory, process orders and payments, build customer relationships and leverage analytics and reporting. It focuses on merchant and subscription solutions. The company was founded on September 28, 2004 and is headquartered in Ottawa, Canada."
+    },{
+      "ticker": "SIRI",
+      "logo": "https://s3-symbol-logo.tradingview.com/sirius-xm--big.svg",
+      "description": "SiriusXM Holdings, Inc. engages in the provision of audio entertainment. It operates through Sirius XM and Pandora and Off-Platform segments. The company was founded on May 17, 1990, and is headquartered in New York, NY."
+    },{
+      "ticker": "SNAP",
+      "logo": "https://s3-symbol-logo.tradingview.com/snap--big.svg",
+      "description": "Snap, Inc. is a technology company. It engages in the provision of a visual messaging application that was created to help people communicate through short videos and images. The company was founded by Frank Reginald Brown IV, Evan Thomas Spiegel, and Robert C. Murphy in 2010 and is headquartered in Santa Monica, CA."
+    },{
+      "ticker": "SNPS",
+      "logo": "https://s3-symbol-logo.tradingview.com/synopsys--big.svg",
+      "description": "Synopsys, Inc. engages in the provision of electronic design automation (EDA) software that engineers use to design and test integrated circuits (ICs). It also offers semiconductor intellectual property (IP) products. It operates through the following segments: EDA, Design IP, Software Integrity, and Other. The EDA segment includes silicon design, verification products and services, system integration products and services, digital, custom, and FPGA IC design software, verification software and hardware products, and manufacturing software products. The Software Integrity segment includes a solution for building security and compliance testing into the customers' software development lifecycle and supply chain. The company was founded by Aart J. de Geus, Bill Krieger, Dave Gregory, and Rick Rudell in December 1986 and is headquartered in Sunnyvale, CA."
+    },{
+      "ticker": "STLA",
+      "logo": "https://s3-symbol-logo.tradingview.com/stellantis--big.svg",
+      "description": "Stellantis NV engages in the design, manufacture, distribution, and sale of vehicles. It offers its products under the Abarth, Alfa Romeo, Chrysler, Citroën, Dodge, DS, Fiat, Fiat Professional, Jeep, Lancia, Opel, Peugeot, Ram, and Vauxhall brands. The company was founded on April 01, 2014 and is headquartered in Hoofddorp, the Netherlands."
+    },{
+      "ticker": "TM",
+      "logo": "https://s3-symbol-logo.tradingview.com/toyota--big.svg",
+      "description": "Toyota Motor Corporation (Toyota) conducts business in the automotive industry. The Company also conducts business in finance and other industries. The Company's segments include Automotive, Financial Services and All Other. Toyota sells its vehicles in approximately 190 countries and regions. Toyota's markets for its automobiles are Japan, North America, Europe and Asia. The Company's Automotive segment includes the design, manufacture, assembly and sale of passenger vehicles, minivans and commercial vehicles, such as trucks and related parts and accessories. The Company's Financial Services segment consists of providing financing to dealers and their customers for the purchase or lease of Toyota vehicles. The All Other segment includes the design, manufacturing and sale of housing, telecommunications and other businesses. Its information technology related businesses include a Web portal for automobile information called GAZOO.com."
+    },{
+      "ticker": "TRIP",
+      "logo": "https://s3-symbol-logo.tradingview.com/tripadvisor--big.svg",
+      "description": "TripAdvisor, Inc. is an online travel company, which owns and operates a portfolio of online travel brands. It operates through the following segments: Brand Tripadvisor, Viator, and TheFork. The Brand Tripadvisor segment offers travelers and experience seekers an online global platform for travelers to discover, generate, and share authentic user-generated content. The Viator segment enables travelers to discover and book iconic, unique, and memorable experiences from experience operators around the globe. The TheFork segment provides an online marketplace that enables diners to discover and book online reservations. The company was founded by Nicholas Shanny and Stephen Kaufer in February 2000 and is headquartered in Needham, MA."
+    },{
+      "ticker": "TTD",
+      "logo": "https://s3-symbol-logo.tradingview.com/the-trade-desk--big.svg",
+      "description": "The Trade Desk, Inc. engages in the provision of a self-service and cloud-based ad-buying platform. It operates through the United States and International geographical segments. The firm offers omnichannel advertising, audience targeting, solutions for identity, application programming interface (API), custom, and programmatic, measurement and optimization. The company was founded by Jeffrey Terry Green and David Pickles in November 2009 and is headquartered in Ventura, CA."
+    },{
+      "ticker": "TTWO",
+      "logo": "https://s3-symbol-logo.tradingview.com/take-two-interactive-software--big.svg",
+      "description": "Take-Two Interactive Software, Inc. engages in the development, publishing, and marketing of interactive software games. Its products are designed for console systems, handheld gaming systems, and personal computers, including smart phones and tablets, and are delivered through physical retail, digital download, online platforms, and cloud streaming services. The company was founded by Ryan A. Brant in 1993 and is headquartered in New York, NY."
+    },{
+      "ticker": "UPWK",
+      "logo": "https://s3-symbol-logo.tradingview.com/upwork--big.svg",
+      "description": "Upwork, Inc. is an online marketplace that enables businesses to find, hire, and pay freelancers for short-term and longer-term projects. Its marketplace offerings include Upwork Basic, Upwork Plus, Upwork Business, Upwork Enterprise, and Upwork Payroll. The company was founded by Odysseas Tsatalos and Efstratios Karamanlakis in December 2013 and is headquartered in San Francisco, CA."
+    },{
+      "ticker": "VOD",
+      "logo": "https://s3-symbol-logo.tradingview.com/vodafone--big.svg",
+      "description": "Vodafone Group Plc engages in telecommunication services in Europe and internationally. It offers mobile services that enable customers to call, text and access data, fixed line services, including broadband, television offerings, and voice and convergence services under the GigaKombi and Vodafone One names. It also provides mobile, fixed and a suite of converged communication services, such as Internet of Things (IoT) comprising managed IoT connectivity, automotive and insurance services, as well as smart metering and health solutions, cloud and security portfolio comprising public and private cloud services, as well as cloud-based applications and products for securing networks and devices and international voice, IP transit and messaging services to support business customers that include small home offices and large multi-national companies. The company was founded on July 17, 1984 and is headquartered in Newbury, the United Kingdom."
+    },{
+      "ticker": "VRSN",
+      "logo": "https://s3-symbol-logo.tradingview.com/verisign--big.svg",
+      "description": "VeriSign, Inc. provides domain name registry services and Internet infrastructure, which enables Internet navigation for many of the world's most recognized domain names. It enables the security, stability, and resiliency of key Internet infrastructure and services, including providing root zone maintainer services. The company was founded by D. James Bidzos in 1995, and is headquartered in Reston, VA."
+    },{
+      "ticker": "WBA",
+      "logo": "https://s3-symbol-logo.tradingview.com/walgreens-boots-alliance--big.svg",
+      "description": "Walgreens Boots Alliance, Inc. engages in the provision of healthcare and retail pharmacy services. It operates through the following segments: United States Retail Pharmacy, International, and United States Healthcare. The US Retail Pharmacy segment includes the operation of retail drugstores, health and wellness services, specialty and home delivery pharmacy services, and equity method investment. The International segment offers pharmacy-led health and beauty retail businesses outside the US and the pharmaceutical wholesaling and distribution business in Germany. The US Healthcare segment delivers improved health outcomes and lower costs for payors and providers through owned and partnered assets. The company was founded by Charles R. Walgreen and John Boot in 1909 and is headquartered in Deerfield, IL."
+    },{
+      "ticker": "WDAY",
+      "logo": "https://s3-symbol-logo.tradingview.com/workday--big.svg",
+      "description": "Workday, Inc. engages in the development of enterprise cloud applications for finance and human resources. It delivers financial management, human capital management and analytics applications designed for companies, educational institutions and government agencies. The company was founded by David A. Duffield and Aneel Bhusri in March 2005 and is headquartered in Pleasanton, CA."
+    },{
+      "ticker": "WKHS",
+      "logo": "https://s3-symbol-logo.tradingview.com/workhorse--big.svg",
+      "description": "Workhorse Group, Inc. is a technology company, which provides sustainable solutions to the commercial transportation sector. It operates as an original equipment manufacturer, which designs and builds battery-electric vehicles including trucks and aircraft. The company was founded by Stephen S. Burns on February 20, 2007, and is headquartered in Sharonville, OH."
+    },{
+      "ticker": "WORK",
+      "logo": "https://s3-symbol-logo.tradingview.com/workpoint-entertainment--big.svg",
+      "description": "Workpoint Entertainment Public Co., Ltd. engages in the production and distribution of television shows and other media. It operates through the following segments: Television Programs, Sales of Goods and Rendering of Other Services, Movies, Concerts and Plays, and Event Marketing. The company was founded on September 11, 1989 and is headquartered in Pathum Thani, Thailand."
+    },{
+      "ticker": "WRBY",
+      "logo": "https://s3-symbol-logo.tradingview.com/warby-parker--big.svg",
+      "description": "Warby Parker, Inc. operates as an online retailer of eyewear for men and women. It engages in the business of selling eyewear products and providing optical services directly to consumers through its retail stores and e-commerce platform. Its products include eyeglasses, sunglasses and contacts. The company was founded by Neil Blumenthal, Andrew Martin Hunt, Jeffrey J. Raider and David Gilboa on May 7, 2010 and is headquartered in New York, NY."
+    },{
+      "ticker": "WUBA",
+      "logo": "https://g.foolcdn.com/editorial/images/215782/58-com-logo.png",
+      "description": "58Com Inc Adr"
+    },{
+      "ticker": "WYNN",
+      "logo": "https://s3-symbol-logo.tradingview.com/wynn-resorts--big.svg",
+      "description": "Wynn Resorts Ltd. is a holding company, which engages in the design, development, and operation of destination casino resorts. It operates through the following segments: Wynn Palace, Wynn Macau, Las Vegas Operations, Wynn Interactive and Encore Boston Harbor. The company was founded by Stephen Alan Wynn, Elaine P. Wynn, and Kazuo Okada in 2002 and is headquartered in Las Vegas, NV."
+    },{
+      "ticker": "YUM",
+      "logo": "https://s3-symbol-logo.tradingview.com/yum-brands--big.svg",
+      "description": "Yum! Brands, Inc. is a service restaurant company, which engages in the development, operation, franchise, and licenses of a system of restaurants. It operates through the following segments: KFC Division, Pizza Hut Division, Taco Bell Division, and Habit Burger Grill Division. The company was founded in 1997 and is headquartered in Louisville, KY."
+    },{
+      "ticker": "ZG",
+      "logo": "https://s3-symbol-logo.tradingview.com/zillow-group--big.svg",
+      "description": "Zillow Group, Inc. engages in the provision of real estate and home-related information marketplaces on mobile and the web. The company was founded by Richard N. Barton and Lloyd D. Frink in December 2004 and is headquartered in Seattle, WA."
+    },{
+      "ticker": "ZS",
+      "logo": "https://s3-symbol-logo.tradingview.com/zscaler--big.svg",
+      "description": "Zscaler, Inc. engages in the provision of a cloud-based internet security platform. It offers Zero Trust Exchange, Zscaler Client Connector, Zscaler Internet Access, Zscaler Private Access, Zscaler B2B, Zscaler Cloud Protection, and Zscaler Digital Experience. The company was founded by Jagtar Singh Chaudhry and K. Kailash in September 2007 and is headquartered in San Jose, CA."
+    },
+    {
+      "ticker": "PSX",
+      "description": "Phillips 66 engages in the processing, transportation, storage, and marketing of fuels and other related products. The company operates through the following segments: Midstream, Chemicals, Refining, and Marketing & Specialties. The Midstream segment provides crude oil and refined products transportation, terminal, and processing services, as well as natural gas, natural gas liquids, and liquefied petroleum gas transportation, storage, processing, and marketing services. The Chemicals segment produces and markets petrochemicals and plastics worldwide. The Refining segment Refines crude oil and other feedstocks into petroleum products such as gasoline, distillates, and aviation fuels. The Marketing and Specialties segment purchases for resale and markets refined petroleum products such as base oils and lubricants, and power generation operations. The company was founded in 1875 and is headquartered in Houston, TX."
+    }
+  ]
+}

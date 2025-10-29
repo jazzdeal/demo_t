@@ -1,0 +1,50 @@
+/* scrollbar */
+@import 'simplebar-react/dist/simplebar.min.css';
+
+/* lazy image */
+@import 'react-lazy-load-image-component/src/effects/blur.css';
+
+/* map */
+@import 'mapbox-gl/dist/mapbox-gl.css';
+
+/* editor */
+@import 'react-quill/dist/quill.snow.css';
+
+/* carousel */
+@import 'slick-carousel/slick/slick.css';
+@import 'slick-carousel/slick/slick-theme.css';
+
+/* lightbox */
+@import 'yet-another-react-lightbox/styles.css';
+@import 'yet-another-react-lightbox/plugins/captions.css';
+@import 'yet-another-react-lightbox/plugins/thumbnails.css';
+
+body {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.css-1wv09bh-MuiButtonBase-root-MuiTab-root {
+  margin-right: 16px !important;
+}
+
+.css-hiz55l-MuiInputBase-root-MuiOutlinedInput-root {
+  padding-left: 4px !important;
+  padding-right: 4px !important;
+
+  .css-19tai0n-MuiInputBase-input-MuiOutlinedInput-input {
+    text-align: center;
+  }
+}
+
+.css-jjtu05 {
+  height: auto !important;
+}
+.rtl-jjtu05 {
+  height: auto !important;
+}
+
+.infinite-scroll-component {
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}

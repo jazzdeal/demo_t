@@ -1,0 +1,22 @@
+{
+  "Deposit": "Storten",
+  "Withdraw": "Opnemen",
+  "Please enter the amount to withdraw:": "Voer het op te nemen bedrag in:",
+  "Balance": "Saldo",
+  "Equity": "Eigen vermogen",
+  "Open P/L": "Open P/L",
+  "Margin level": "Marge niveau",
+  "Free margin": "Vrije marge",
+  "Used margin": "Gebruikte marge",
+  "Pending": "In afwachting",
+  "Close": "Sluiten",
+  "Rejected": "afvist",
+  "Close P/L": "Sluit P/L",
+  "Credit": "Krediet",
+  "Buy": "Kopen",
+  "Sell": "Verkopen",
+  "Change account password": "Wachtwoord van account wijzigen",
+  "Logout": "Uitloggen",
+  "Transaction history": "Transactiegeschiedenis",
+  "Contact Us": "Contacteer ons"
+}

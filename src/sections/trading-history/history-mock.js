@@ -1,0 +1,38 @@
+export const HISTORY_MOCK = [
+  {
+    id: 0,
+    status: 2,
+    transaction_type: 1,
+    currency: 'USD',
+    provider: 'PayPal',
+    amount: 1000,
+    date: '8th January 2024',
+  },
+  {
+    id: 1,
+    status: 0,
+    transaction_type: 2,
+    currency: 'GRP',
+    provider: 'Binance',
+    amount: 10000,
+    date: '8th January 2024',
+  },
+  {
+    id: 2,
+    status: 1,
+    transaction_type: 1,
+    currency: 'UAH',
+    provider: 'Cucoin',
+    amount: 55,
+    date: '9th December 2023',
+  },
+  {
+    id: 3,
+    status: 2,
+    transaction_type: 2,
+    currency: 'USD',
+    provider: 'Cash',
+    amount: 9003,
+    date: '8th January 2024',
+  },
+];
